@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#faf6ee,#221f1b);--ink:light-dark(#3a342c,#ddd5c7);--soft:light-dark(#675e51,#b0a696);--line:light-dark(#e4dbcb,#3d3830);--zone:light-dark(#f2ebde,#2c2823);--side:light-dark(#efe7d8,#1b1916);--link:light-dark(#2f6656,#9cc5b3);--btn:light-dark(#38705f,#3c7564);--onbtn:#fdfaf3;--amber:light-dark(#f0cf8e,#d9b36c)}
+:root{color-scheme:light dark;--bg:light-dark(#faf6ee,#221f1b);--ink:light-dark(#3a342c,#ddd5c7);--soft:light-dark(#675e51,#b0a696);--line:light-dark(#e4dbcb,#3d3830);--card:light-dark(#fffdf8,#2a2621);--zone:light-dark(#f4eddf,#36312a);--side:light-dark(#efe7d8,#1b1916);--link:light-dark(#2f6656,#9cc5b3);--btn:light-dark(#38705f,#3c7564);--onbtn:#fdfaf3;--amber:light-dark(#f0cf8e,#d9b36c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans Georgian",system-ui,sans-serif;overflow-wrap:break-word}
@@ -15,26 +15,32 @@ a{color:var(--link)}ul{padding-inline-start:22px}li{padding:4px 0}button,input{f
 </style></head><body>
 
 <style>
-body{display:grid;grid-template-columns:300px minmax(0,1fr)}
-#side{background:var(--side);color:var(--ink);border-inline-end:1px solid var(--line);position:sticky;top:0;height:100vh;overflow-y:auto;padding:28px 20px;font-size:16px}
+body{display:grid;grid-template-columns:290px minmax(0,1fr) 250px;align-items:start}
+#side{background:var(--side);color:var(--ink);border-inline-end:1px solid var(--line);position:sticky;top:0;height:100vh;overflow-y:auto;padding:22px 20px;font-size:16px}
 #side a{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:14px;min-height:46px;padding:4px 10px;border-radius:10px;line-height:1.35}
 #side a:hover{background:var(--zone)}#side a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
-#side .t{font-size:21px;font-weight:700;line-height:1.3;padding:0 10px}#side .now{padding:8px 10px 18px;font-size:15px;line-height:1.5}
-#side ol{list-style:none;padding:0;margin:10px 0;position:relative}#side ol::before{content:"";position:absolute;left:24px;top:24px;bottom:24px;width:3px;background:light-dark(#cfc3ae,#4d463c)}
-#side li{position:relative}#side i{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid light-dark(#b9ab93,#6b6153);background:var(--side);color:var(--soft);font-style:normal;font-weight:700;font-size:15px}
+#side .t{font-size:21px;font-weight:700;line-height:1.3;padding:0 10px}#side .now{padding:6px 10px 10px;font-size:15px;line-height:1.5}
+#side ol{list-style:none;padding:0;margin:4px 0;position:relative}#side ol::before{content:"";position:absolute;left:24px;top:24px;bottom:24px;width:3px;background:light-dark(#cfc3ae,#4d463c)}
+#side li{position:relative}#side li a{min-height:42px}#side i{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid light-dark(#b9ab93,#6b6153);background:var(--side);color:var(--soft);font-style:normal;font-weight:700;font-size:15px}
 #side i.on{background:var(--btn);border-color:var(--btn);color:var(--onbtn)}#side [aria-current] i{background:var(--amber);color:#3a2c10;border-color:var(--amber)}
-main{padding:clamp(24px,4vw,56px) clamp(16px,5vw,72px) 72px}.v{max-width:760px;margin-inline:auto}.v[hidden]{display:none}
-.hh{padding:14px 10px 4px;font-size:15px;color:var(--soft)}#side .hl{display:none}#side .hp{min-height:40px}
-@media(max-width:860px){.hh{display:none}#side .hp{display:none}#side .hl{display:flex}#side .hl.cur{background:var(--bg);font-weight:700}body{display:block}#side{height:auto;z-index:2;border:0;border-bottom:1px solid var(--line);padding:12px 0 8px;overflow:visible}#side .t{font-size:17px;padding:0 16px}#side .now{display:none}
-#nav{display:flex;overflow-x:auto;padding:6px 12px 0;scrollbar-width:none}#nav>a,#nav li{flex:none}#side ol{display:flex;margin:0;flex:none}#side ol::before{left:20px;right:20px;top:23px;bottom:auto;width:auto;height:3px}#side li{padding:0}#side li a{padding:4px 7px}#side li span{display:none}#side li [aria-current] span{display:inline}#side a{min-height:44px;font-size:15px;gap:8px}}
+main{grid-column:2;grid-row:1;padding:clamp(24px,3.5vw,48px) clamp(16px,3.5vw,48px) 96px}.v{max-width:760px;margin-inline:auto}.v[hidden]{display:none}
+.hh{padding:10px 10px 4px;font-size:15px;color:var(--soft)}#side .hl{display:none}#side .hp{min-height:38px;padding-inline-start:24px}
+#side .grp{border:0;margin:0;border-radius:0}#side .grp summary{padding:5px 10px;color:var(--ink);font-weight:600}#side .grp>div{padding:0 0 6px}#side em{margin-inline-start:auto;white-space:nowrap;font-style:normal;font-size:14px;color:var(--soft);font-weight:400}
+#toc{grid-column:3;grid-row:1;position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:52px 20px 24px 0;font-size:15px}#toc summary{padding:0 0 10px 14px;color:var(--soft);font-weight:400;list-style:none;pointer-events:none}#toc summary::-webkit-details-marker{display:none}#toc summary b{display:none}#toc{border:0;margin:0}#toc>div{padding:0;border-inline-start:2px solid var(--line)}
+#toc button{display:block;width:100%;min-height:38px;padding:7px 12px;border:0;border-inline-start:3px solid transparent;margin-inline-start:-2px;background:none;color:var(--soft);text-align:start;line-height:1.4}#toc button:hover{color:var(--ink)}#toc [aria-current]{border-color:var(--link);color:var(--ink);font-weight:700}#toc[hidden]{display:none}
+@media(max-width:1180px){body{grid-template-columns:270px minmax(0,1fr);grid-template-rows:auto 1fr}#side{grid-row:1/3}main{grid-row:2}
+#toc{grid-column:2;grid-row:1;z-index:1;top:var(--top,0px);overflow:visible;padding:0;background:var(--bg);border-bottom:1px solid var(--line);border-radius:0}#toc summary{pointer-events:auto;display:flex;gap:8px;align-items:center;min-height:50px;padding:8px clamp(16px,3.5vw,48px)}#toc summary b{display:block;flex:1;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#toc summary::after{content:"";width:9px;height:9px;border:solid var(--link);border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 4px 0}#toc[open] summary::after{transform:rotate(225deg);margin-top:4px}
+#toc>div{position:absolute;inset-inline:0;top:100%;background:var(--card);border:0;border-bottom:1px solid var(--line);box-shadow:0 14px 24px #0002;padding:6px clamp(4px,2.5vw,36px) 12px;max-height:60vh;overflow-y:auto}#toc button{min-height:44px;font-size:16px;margin:0}}
+@media(max-width:860px){.grp,.hh{display:none}#side .hp{display:none}#side .hl{display:flex}#side .hl.cur{background:var(--bg);font-weight:700}body{display:block}#side{height:auto;z-index:2;border:0;border-bottom:1px solid var(--line);padding:12px 0 8px;overflow:visible}#side .t{font-size:17px;padding:0 16px}#side .now{display:none}
+#nav{display:flex;overflow-x:auto;padding:6px 12px 0;scrollbar-width:none}#nav>a,#nav li{flex:none}#side ol{display:flex;margin:0;flex:none}#side ol::before{left:20px;right:20px;top:23px;bottom:auto;width:auto;height:3px}#side li{padding:0}#side li a{padding:4px 7px}#side li span,#side em{display:none}#side li [aria-current] span{display:inline}#side a{min-height:44px;font-size:15px;gap:8px}}
 </style>
 <aside id="side"><p class="t">პირველი შეკვეთის რუკა</p><p class="now" id="now"></p><nav id="nav" aria-label="რუკა"></nav></aside>
 
 <style>
-.lead{color:var(--soft);font-size:19px;line-height:1.6;margin-top:10px}.sec{margin-top:40px}.sec>h2{margin-bottom:12px}.sec p+p{margin-top:12px}
+.lead{color:var(--soft);font-size:19px;line-height:1.6;margin-top:10px}.sec{margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px)}.sec>:last-child .check:last-child,.sec>.check:last-child,.sec .dl li:last-child{border-bottom:0;padding-bottom:0}.lead+.sec,.fg+.sec,.pr+.sec{margin-top:28px}.sec>h2{margin-bottom:10px}.sec p+p{margin-top:12px}
 .tag{color:var(--soft);font-size:15px;margin-bottom:4px}
 .warn{background:light-dark(#f8e8c4,#3b311d);padding:16px 20px;border-radius:12px;margin-top:20px}
-.ord{display:grid;gap:10px}.ord button{display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 14px;text-align:start;padding:16px 18px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);line-height:1.55}
+.ord{display:grid;gap:10px}.ord button{display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 14px;text-align:start;padding:16px 18px;border:2px solid var(--line);border-radius:14px;background:none;color:var(--ink);line-height:1.55}
 .ord button::before{content:"";box-sizing:border-box;width:22px;height:22px;margin-top:2px;border:2px solid var(--soft);border-radius:50%;grid-row:span 2}.ord [aria-pressed=true]{border-color:var(--link);background:var(--zone)}.ord [aria-pressed=true]::before{border:7px solid var(--link)}
 .ord button>b{display:block}.ord span{font-size:16px;color:var(--soft)}
 #biz{display:block;width:100%;min-height:50px;margin-top:6px;padding:10px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
@@ -42,12 +48,15 @@ main{padding:clamp(24px,4vw,56px) clamp(16px,5vw,72px) 72px}.v{max-width:760px;m
 .check{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}.check input{appearance:none;flex:none;width:26px;height:26px;margin:1px 0 0;border:2px solid var(--soft);border-radius:7px;cursor:pointer}
 .check input:checked{border-color:var(--btn);background:var(--btn) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l5 5 9-11'/%3E%3C/svg%3E") center/18px no-repeat}.check input:checked+span{color:var(--soft)}
 #score{margin-top:16px;font-weight:600}.fg{margin-top:16px;padding:12px 16px;border:1px solid var(--line);border-radius:12px}
-.goal{background:var(--zone);border-radius:14px;padding:18px 20px;margin-top:40px}
+.goal{background:light-dark(#e3ede5,#26352f);border-radius:16px;padding:20px clamp(18px,3vw,28px);margin-top:20px}.goal h3{margin-bottom:4px}
+.back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:10px;padding:6px 16px;border-radius:12px;background:light-dark(#e3ede5,#26352f);font-weight:600;text-decoration:none}
+.pr{display:flex;align-items:center;gap:14px;margin-top:20px;font-size:15px;color:var(--soft)}.pr i{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}.pr i::before{content:"";display:block;height:100%;width:var(--w,0%);background:var(--btn);border-radius:4px}
 details{border:1px solid var(--line);border-radius:12px;margin-top:12px}summary{padding:14px 18px;font-weight:600;color:var(--link)}details>div{padding:0 18px 18px}
 .msg{white-space:pre-line;background:var(--zone);border-radius:12px;padding:16px 18px;font-size:16px}
 .copy{min-height:44px;padding:8px 18px;margin-top:12px;border:2px solid var(--link);border-radius:12px;background:none;color:var(--link);font-weight:600}
 .step{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:32px}.step a{display:grid;place-items:center;min-height:52px;padding:10px 24px;border-radius:12px;text-decoration:none;font-weight:700;border:2px solid var(--line)}.step a.go{background:var(--btn);border-color:var(--btn);color:var(--onbtn);margin-inline-start:auto}
 </style>
+<details id="toc"><summary>ამ გვერდზე<b id="tc"></b></summary><div id="tl" role="navigation" aria-label="ამ გვერდზე"></div></details>
 <main>
 <section class="v" id="v-start">
 <h1 tabindex="-1">შენი ამოცანა</h1>
@@ -70,7 +79,7 @@ details{border:1px solid var(--line);border-radius:12px;margin-top:12px}summary{
 <div class="step"><a class="go" href="#s1">დაიწყე: 1. არჩევა</a></div>
 </section>
 <div id="stages"></div>
-<section class="v" id="v-help" hidden><h1 tabindex="-1">დამხმარე გვერდები</h1><p class="lead">გახსენი მაშინ, როცა გაჩერებაზე დაგჭირდება. ყველაფრის წინასწარ წაკითხვა საჭირო არ არის.</p><div class="hub" id="hub"></div></section>
+<section class="v" id="v-help" hidden><h1 tabindex="-1">დამხმარე გვერდები</h1><p class="lead">გახსენი მაშინ, როცა გაჩერებაზე დაგჭირდება. ყველაფრის წინასწარ წაკითხვა საჭირო არ არის.</p><div id="hub"></div></section>
 
 <style>
 .pics{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:18px;align-items:start;margin-top:14px}.pics figure,.pair figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-bottom:6px}
@@ -82,7 +91,7 @@ details{border:1px solid var(--line);border-radius:12px;margin-top:12px}summary{
 .flow{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px}.flow span{position:relative;padding:10px 14px;border-radius:10px;background:var(--zone);font-size:16px}.flow span:not(:last-child)::after{content:"→";position:absolute;right:-21px;color:var(--ink)}.flow .e{background:var(--btn);color:var(--onbtn)}.ds{display:flex;gap:10px}.ds i{flex:1;height:64px;border-radius:10px;border:1px solid var(--line)}
 .kv{margin:0}.kv dt{font-weight:700;margin-top:14px}.kv dd{margin:2px 0 0}
 .chat{display:grid;gap:10px}.chat p{max-width:85%;padding:12px 16px;border-radius:14px;background:var(--zone);margin:0}.chat p+p{margin:0}.chat .me{justify-self:end;background:light-dark(#dfeae3,#263a33)}
-.links{display:flex;flex-wrap:wrap;gap:10px}.links a,.hub a{border:1px solid var(--line);border-radius:12px;padding:10px 16px;text-decoration:none;font-weight:600}.hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}.hub a{padding:16px 18px}.hub span{display:block;font-weight:400;font-size:16px;color:var(--soft);line-height:1.5}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a,.hub a{border:1px solid var(--line);border-radius:12px;padding:10px 16px;text-decoration:none;font-weight:600}.hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hub a{padding:16px 18px}.hub span{display:block;font-weight:400;font-size:16px;color:var(--soft);line-height:1.5}
 @media(max-width:600px){.pics,.hub{grid-template-columns:minmax(0,1fr)}.pics .m{max-width:230px}}
 </style>
 <section class="v" id="v-ready" hidden><h1 tabindex="-1">მზად ხარ დამოუკიდებლად?</h1><p class="lead">ეს სია აღწერს, რას აკეთებს დიზაინერი პროექტზე თავიდან ბოლომდე. მონიშნე მხოლოდ ის, რაც მენტორის დახმარების გარეშე გააკეთე.</p><div class="sec" id="rd"></div><p class="tag" style="margin-top:12px">მონიშვნები მიმდინარე შეკვეთისთვის ინახება. შეადარე პირველი და მესამე შეკვეთა.</p><div class="goal"><h3>როგორ წაიკითხო შედეგი</h3><p>მე-3 შეკვეთაზე მინიმუმ 8 მონიშვნა გჭირდება, რომ ნამდვილი კლიენტი მშვიდად აიღო. რაც ცარიელი დარჩა, იმაზე მენტორთან ერთად ივარჯიშე.</p></div></section>
@@ -317,7 +326,7 @@ const S=[
 {n:'ბრიფი და კვლევა',d:'დღე 1–2',r:'',c:1,w:'არკვევ, რა სჭირდება კლიენტს და ვინ არის მისი მომხმარებელი.',g:'01 Research: პრობლემა, გადაწყვეტა, მომხმარებლები, personas, კონკურენტები',
  t:['მოვამზადე 7–10 კითხვა და ველაპარაკე კლიენტს','დავწერე ბრიფი და კლიენტმა დაადასტურა','ველაპარაკე 3–5 ნამდვილ მომხმარებელს ან შევკრიბე მათი კომენტარები','გავაკეთე 1–2 persona ნამდვილი პასუხებით','შევადგინე სამუშაო გეგმა დღეებად'],
  k:['ჰკითხე მიზანი: „რა უნდა გააკეთოს ადამიანმა საიტზე?“','ბუნდოვანი პასუხი დააზუსტე: „ლამაზში რას გულისხმობთ? მაჩვენეთ მაგალითი.“','შეთანხმდით: რა შედის, 2 რაუნდი შესწორება, ვადა.'],
- u:['მესიჯის ნიმუში ზემოთ, „კლიენტთან“ ნაწილში','კლიენტის ლოგო, ფოტოები, ფასები'],
+ u:['მესიჯის ნიმუში ამავე გვერდზე, „კლიენტთან“ ნაწილში','კლიენტის ლოგო, ფოტოები, ფასები'],
  p:'დამწყები დიზაინერი ვარ და ვხვდები კლიენტს: [ბიზნესი]. მინდა მისთვის landing page.\nშენ ხარ ამ ბიზნესის მფლობელი: დაკავებული, დიზაინში არ ერკვევი და ბუნდოვნად პასუხობ.\nმე დაგისვამ კითხვებს, შენ მოკლედ მიპასუხე, თითო პასუხი თითო მესიჯში.\nროცა დავწერ „დასასრული“, მითხარი, რომელი მნიშვნელოვანი კითხვა გამომრჩა.',
  f:'ბრიფი დადასტურებულია და კვლევაში არც ერთი გამოგონილი ციფრი არ არის.'},
 {n:'სტრუქტურა',d:'დღე 2',r:'',c:0,w:'წყვეტ, რა გვერდები და სექციები სჭირდება და რა გზას გადის მომხმარებელი.',g:'02 Site Map & User Flow',
@@ -372,6 +381,7 @@ const M=[
 const R=[['რეფერენსები',[['Mobbin','https://mobbin.com','ნამდვილი აპები და საიტები'],['Land-book','https://land-book.com','landing page-ები'],['Lapa Ninja','https://www.lapa.ninja','landing page-ები სფეროების მიხედვით']]],['შრიფტი და ფერი',[['Google Fonts','https://fonts.google.com','ენის ფილტრში აირჩიე Georgian'],['Realtime Colors','https://www.realtimecolors.com','ფერები მზა გვერდზე'],['WebAIM','https://webaim.org/resources/contrastchecker/','ტექსტზე მინიმუმ 4.5:1']]],['ფოტო და ხატულა',[['Unsplash','https://unsplash.com','უფასო ფოტოები'],['Pexels','https://www.pexels.com','უფასო ფოტოები და ვიდეო'],['Lucide','https://lucide.dev','ერთი სტილის ხატულები']]],['Figma',[['Figma Community','https://www.figma.com/community','მზა ფაილები სასწავლად'],['Figma Help','https://help.figma.com','როცა ღილაკს ვერ პოულობ']]],['ბიზნესის კვლევა',[['Google Maps','https://www.google.com/maps','ბიზნესები და შეფასებები'],['Meta Ad Library','https://www.facebook.com/ads/library','რა რეკლამას უშვებენ კონკურენტები']]],['მზა საიტის შემოწმება',[['PageSpeed Insights','https://pagespeed.web.dev','რამდენად სწრაფია საიტი']]],['პორტფოლიო',[['Behance','https://www.behance.net','ნახე, როგორ აღწერენ პროექტს სხვები']]]];
 const W=['<b>სწავლობ:</b> მთელ გზას თავიდან ბოლომდე. აირჩიე ბიზნესი, სადაც თვითონ ყოფილხარ. მენტორი კლიენტს თამაშობს და ყოველ გაჩერებაზე გამოწმებს.','<b>სწავლობ:</b> სწორ კითხვებს და დაგეგმვას. აირჩიე სფერო, რომელიც არ იცი: კლინიკა, ავტოსერვისი, სასტუმრო. მენტორი ამოწმებს ბრიფს, ესკიზს და ეკრანებს.','<b>სწავლობ:</b> დამოუკიდებლად მუშაობას და კლიენტთან მიწერას. აირჩიე ბიზნესი, რომელსაც დიზაინს მართლა აჩვენებ. მენტორი მხოლოდ საბოლოო ვერსიას ნახავს.','<b>სწავლობ:</b> ნამდვილ კლიენტთან და ვადაში მუშაობას. ყველაფერს შენ აკეთებ, მენტორი მხოლოდ საიტს აწყობს.'];
 const H=[['ex','მაგალითი','ერთი პროექტი თავიდან ბოლომდე, ყველა შედეგით'],['plan','დაგეგმვა','საათების განაწილება და გეგმის შაბლონი'],['rules','დიზაინის წესები','ზომები, ფერი, შრიფტი და ხარისხის სია'],['figma','მუშაობა Figma-ში','ფაილი, აწყობა, mobile, კლავიშები'],['deal','შეთანხმება და ფასი','ზარი, პირობები, ფასის დათვლა'],['live','დეველოპერთან','რას გადასცემ და როგორ ამოწმებ საიტს'],['port','Case study და პორტფოლიო','აგებულება, სურათები, გამოქვეყნება'],['leads','კლიენტების მოზიდვა','ვის მისწერო, რა და როდის'],['ai','AI-ს გამოყენება','რას მისცე და რა შეამოწმო'],['stuck','თუ გაიჭედე','ხშირი სიტუაციები და პირველი ნაბიჯი'],['res','რესურსები','ბმულები, რომლებიც დაგჭირდება'],['ready','მზად ხარ დამოუკიდებლად?','რა უნდა შეგეძლოს თვის ბოლოს']];
+const G=[['როგორ გააკეთო',['ex','plan','rules','figma','ai']],['კლიენტი და შეკვეთა',['leads','deal','live']],['შედეგი',['port','ready']],['დახმარება',['stuck','res']]],hn=k=>H.find(h=>h[0]===k)[1];
 const HS=[['ex','leads'],['ex','plan','deal'],['ex','figma'],['ex','rules'],['rules','figma'],['rules','figma','stuck'],['ex','deal','stuck'],['live','figma'],['port','ex']]; // გაჩერება → დამხმარე გვერდები
 const QA=['უცხო ადამიანმა 5 წამში თქვა, რას ყიდის გვერდი','მთავარი ღილაკი პირველ ეკრანზე ჩანს, mobile-ზეც','ყველა ღილაკი ერთნაირია და გასაგებად წერია, რა მოხდება','დაშორებები მხოლოდ 8-ის ჯერადია','მაქსიმუმ 2 შრიფტი და 4 ფერი','ტექსტის კონტრასტი შემოწმებულია','ტექსტი mobile-ზე 16-ზე ნაკლები არ არის','ფოტოები მკვეთრია და ერთ სტილშია','ყველა ფაქტი შემოწმებულია: ფასი, მისამართი, საათები','ტექსტი ხმამაღლა წავიკითხე და შეცდომები გავასწორე','გრძელი სახელი ან ფასი ბარათს არ აფუჭებს','ფორმას აქვს შეცდომის და წარმატების ტექსტი','აქტიური მენიუ სწორ გვერდს აჩვენებს','ერთი და იგივე თარიღი, ფასი და მისამართი ყველა ეკრანზე ემთხვევა'];
 const RD=['ვიპოვე ბიზნესი და პირველი მესიჯი თვითონ მივწერე','ზარზე კითხვები დავსვი და მიზანი დავაზუსტე','ბრიფი და პირობები დავწერე და დავადასტურებინე','გეგმა დღეებად შევადგინე და ვადაში ჩავეტიე','sitemap, user flow და ესკიზი დახმარების გარეშე გავაკეთე','დიზაინ სისტემა და ეკრანები დახმარების გარეშე ავაწყე','შეცდომები ჩემით ვიპოვე, სანამ სხვა მაჩვენებდა','დიზაინი ავხსენი და „არ მომწონს“ კონკრეტულ სიად ვაქციე','დეველოპერს ფაილი ისე გადავეცი, რომ კითხვა თითქმის არ გაუჩნდა','აწყობილი საიტი დიზაინს შევადარე','case study გამოვაქვეყნე'];
@@ -383,15 +393,15 @@ const now=new Date(),day=now.getFullYear()*1e4+(now.getMonth()+1)*100+now.getDat
 st.o=day<20270105?0:day<20270112?1:day<20270119?2:3;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
 const box=(id,t)=>`<label class="check"><input type="checkbox" id="${id}"><span>${t}</span></label>`,li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,copy='<button type="button" class="copy">კოპირება</button>';
-$('#nav').innerHTML=`<a href="#start">ამოცანა</a><ol>${S.map((s,i)=>`<li><a href="#s${i+1}" aria-label="${i+1}. ${s.n}"><i>${i+1}</i><span>${s.n}</span></a></li>`).join('')}</ol><p class="hh">დამხმარე</p><a class="hl" href="#help">დამხმარე</a>${H.map(h=>`<a class="hp" href="#${h[0]}">${h[1]}</a>`).join('')}`;
-$('#hub').innerHTML=H.map(h=>`<a href="#${h[0]}">${h[1]}<span>${h[2]}</span></a>`).join('');
+$('#nav').innerHTML=`<a href="#start">ამოცანა</a><ol>${S.map((s,i)=>`<li><a href="#s${i+1}" aria-label="${i+1}. ${s.n}"><i>${i+1}</i><span>${s.n}</span><em></em></a></li>`).join('')}</ol><p class="hh">დამხმარე</p><a class="hl" href="#help">დამხმარე</a>${G.map(g=>`<details class="grp"><summary>${g[0]}</summary><div>${g[1].map(k=>`<a class="hp" href="#${k}">${hn(k)}</a>`).join('')}</div></details>`).join('')}`;
+$('#hub').innerHTML=G.map(g=>`<div class="sec"><h2>${g[0]}</h2><div class="hub">${g[1].map(k=>H.find(h=>h[0]===k)).map(h=>`<a href="#${h[0]}">${h[1]}<span>${h[2]}</span></a>`).join('')}</div></div>`).join('');
 $('#orders').innerHTML=O.map((o,i)=>`<button type="button" id="o${i}"><b>${i+1}. ${o[0]} · ${o[1]}</b><span>${W[i]}</span></button>`).join('');
 $('#stages').innerHTML=S.map((s,i)=>`<section class="v" id="v-s${i+1}" hidden><p class="tag">გაჩერება ${i+1} / ${S.length} · ${s.d}</p><h1 tabindex="-1">${s.n}</h1><p class="lead">${s.w}</p>${s.g?`<p class="fg"><b>გვერდი Figma-ში:</b> ${s.g}</p>`:''}
+<div class="pr"><i></i><span></span></div>
 <div class="sec"><h2>რა უნდა გააკეთო</h2>${s.t.map((t,j)=>box(`u${i}-${j}`,t)).join('')}</div>${i?'':$('#find').innerHTML}
+<div class="sec"><h2>დამხმარე მასალა</h2><div class="links">${HS[i].map(k=>`<a href="#${k}">${hn(k)}</a>`).join('')}</div><div style="margin-top:14px">${li(s.u)}</div></div>
 <div class="sec"><h2>კლიენტთან</h2>${li(s.k)}${MS[i].map(k=>`<details><summary>მესიჯის ნიმუში: ${M[k][0]}</summary><div><div class="msg">${M[k][1]}</div>${copy}</div></details>`).join('')}</div>
 <div class="sec"><h2>AI დაგეხმარება</h2><p>დააკოპირე და კვადრატულ ფრჩხილებში შენი ინფორმაცია ჩაწერე.</p><div class="msg" style="margin-top:12px">${s.p}</div>${copy}</div>
-<div class="sec"><h2>რესურსები</h2>${li(s.u)}<p style="margin-top:8px"><a href="#res">ყველა ბმული</a></p></div>
-<div class="sec"><h2>დაწვრილებით</h2><div class="links">${HS[i].map(k=>{const h=H.find(x=>x[0]===k);return`<a href="#${k}">${h[1]}</a>`}).join('')}</div></div>
 <div class="goal"><h3>მზად ხარ შემდეგისთვის, როცა</h3><p>${s.f}</p></div>
 <div class="step">${i?`<a href="#s${i}">უკან</a>`:'<a href="#start">უკან</a>'}${i<S.length-1?`<a class="go" href="#s${i+2}">შემდეგი: ${S[i+1].n}</a>`:'<a class="go" href="#start">შემდეგი შეკვეთა</a>'}</div></section>`).join('');
 $('#rd').innerHTML=RD.map((q,i)=>box('rd'+i,q)).join('');
@@ -411,13 +421,28 @@ const on=id=>!!st.c[st.o+':'+id],full=i=>S[i].t.every((_,j)=>on(`u${i}-${j}`));
 const upd=()=>{const n=Q.filter((_,i)=>on('q'+i)).length;
  $('#score').textContent=`${n} / 6. `+(n>=5?'კარგი არჩევანია, დაიწყე.':n===4?'შეიძლება, მაგრამ სხვა კანდიდატებიც შეამოწმე.':'დასაწყებად მინიმუმ 5 გჭირდება.');
  $('#now').textContent=`შეკვეთა ${st.o+1}: ${st.b[st.o]||O[st.o][0]}`;
- document.querySelectorAll('#nav i').forEach((e,i)=>{const f=full(i);e.classList.toggle('on',f);e.textContent=f?'✓':i+1})};
+ document.querySelectorAll('#nav i').forEach((e,i)=>{const f=full(i);e.classList.toggle('on',f);e.textContent=f?'✓':i+1;const n=S[i].t.length,d=S[i].t.filter((_,j)=>on(`u${i}-${j}`)).length,p=$(`#v-s${i+1} .pr`);e.parentNode.querySelector('em').textContent=d&&!f?d+'/'+n:'';p.style.setProperty('--w',d/n*100+'%');p.lastElementChild.textContent=f?'ყველა ნაბიჯი შესრულებულია':`${d} / ${n} ნაბიჯი`})};
 const show=()=>{O.forEach((_,i)=>$('#o'+i).setAttribute('aria-pressed',i===st.o));$('#biz').value=st.b[st.o]||'';
  document.querySelectorAll('.check input').forEach(e=>e.checked=on(e.id));upd()};
+let secs=[],last='',lock=-1; // lock: სარჩევში დაჭერილი სექცია, სანამ თვითონ არ დასქროლავს
+for(const x of['wheel','touchmove','keydown'])addEventListener(x,()=>lock=-1,{passive:true});const wideQ=matchMedia('(min-width:1181px)');
+const lim=()=>wideQ.matches?0:$('#toc').getBoundingClientRect().bottom;
+const spy=()=>{if(!secs.length)return;const y=lim()+90;let k=0;secs.forEach((e,i)=>{if(e.getBoundingClientRect().top<=y)k=i});
+ if(scrollY>9&&innerHeight+scrollY>=document.documentElement.scrollHeight-4)k=secs.length-1;
+ if(lock>=0)k=lock;
+ document.querySelectorAll('#tl button').forEach((b,i)=>i===k?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));$('#tc').textContent=secs[k].dataset.t};
+const toc=v=>{lock=-1;secs=[...document.querySelectorAll(`#v-${v} .sec,#v-${v} .goal`)].filter(e=>e.dataset.t=e.querySelector('h2,h3')?.textContent||'');
+ $('#toc').hidden=secs.length<2;$('#toc').open=wideQ.matches;$('#tl').replaceChildren(...secs.map((e,i)=>{const b=document.createElement('button');b.type='button';b.textContent=e.dataset.t;
+ b.onclick=()=>{lock=i;spy();if(!wideQ.matches)$('#toc').open=false;scrollTo({top:scrollY+e.getBoundingClientRect().top-lim()-20,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};return b}));spy()};
+const fit=()=>{document.documentElement.style.setProperty('--top',(innerWidth<=860?$('#side').offsetHeight:0)+'px');spy()};
+wideQ.addEventListener('change',()=>{$('#toc').open=wideQ.matches;spy()});addEventListener('scroll',spy,{passive:true});addEventListener('resize',fit);
+document.addEventListener('click',e=>{if(!wideQ.matches&&!e.target.closest('#toc'))$('#toc').open=false});
 const go=first=>{let v=location.hash.slice(1);if(!/^[a-z0-9]+$/.test(v)||!$('#v-'+v))v='start';const hp=H.some(h=>h[0]===v);$('.hl').classList.toggle('cur',hp);if(hp)$('#nav').scrollLeft=9999;
  document.querySelectorAll('.v').forEach(e=>e.hidden=e.id!=='v-'+v);
  document.querySelectorAll('#nav a').forEach(a=>{if(a.hash==='#'+v){a.setAttribute('aria-current','page');const n=$('#nav');if(a.offsetWidth)n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-n.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});
- if(!first){scrollTo(0,0);$('#v-'+v+' h1').focus({preventScroll:true})}};
+ document.querySelectorAll('.grp').forEach(d=>{if(d.querySelector('[aria-current]'))d.open=true;else if(!first||hp)d.open=false});
+ document.querySelectorAll('.back').forEach(e=>e.remove());if(/^s\d$/.test(v))last=v;else if(hp&&last){const a=document.createElement('a');a.className='back';a.href='#'+last;a.textContent='← დაბრუნდი: '+last[1]+'. '+S[last[1]-1].n;$('#v-'+v).prepend(a)}
+ fit();toc(v);if(!first){scrollTo(0,0);$('#v-'+v+' h1').focus({preventScroll:true})}};
 addEventListener('hashchange',()=>go());
 $('#orders').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.o=+b.id[1];save();show()}});
 $('#biz').addEventListener('input',e=>{st.b[st.o]=e.target.value;save();upd()});
