@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ka"><head><meta charset="utf-8">
+<title>პირველი შეკვეთის რუკა</title>
+<meta name="claude:search" content="სასწავლო რუკა დამწყები დიზაინერისთვის: როგორ აიღოს და ჩააბაროს landing page-ის შეკვეთა 9 ეტაპად. მომხმარებელი გვერდითა მენიუდან ხსნის ეტაპს, ნიშნავს შესრულებულ ნაბიჯებს და აკოპირებს AI prompt-ებსა და მესიჯებს. აქვს სრული მაგალითი, დაგეგმვა, დიზაინის წესები, ფასი, პორტფოლიო და კლიენტების მოზიდვა. ეკრანზე ერთი ეტაპი ჩანს, თბილ ქაღალდისფერ ფონზე. First design order roadmap, step-by-step freelance checklist.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf6ee,#221f1b);--ink:light-dark(#3a342c,#ddd5c7);--soft:light-dark(#675e51,#b0a696);--line:light-dark(#e4dbcb,#3d3830);--zone:light-dark(#f2ebde,#2c2823);--side:light-dark(#efe7d8,#1b1916);--link:light-dark(#2f6656,#9cc5b3);--btn:light-dark(#38705f,#3c7564);--onbtn:#fdfaf3;--amber:light-dark(#f0cf8e,#d9b36c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "Noto Sans Georgian",system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol{margin:0}h1{font-size:clamp(30px,4vw,40px);line-height:1.2;font-weight:700}h2{font-size:22px;line-height:1.35;font-weight:700}h3{font-size:17px;font-weight:700}
+a{color:var(--link)}ul{padding-inline-start:22px}li{padding:4px 0}button,input{font:inherit}button,summary{cursor:pointer}:focus-visible{outline:3px solid var(--link);outline-offset:2px}h1:focus{outline:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+body{display:grid;grid-template-columns:300px minmax(0,1fr)}
+#side{background:var(--side);color:var(--ink);border-inline-end:1px solid var(--line);position:sticky;top:0;height:100vh;overflow-y:auto;padding:28px 20px;font-size:16px}
+#side a{color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:14px;min-height:46px;padding:4px 10px;border-radius:10px;line-height:1.35}
+#side a:hover{background:var(--zone)}#side a[aria-current]{background:var(--bg);color:var(--ink);font-weight:700}
+#side .t{font-size:21px;font-weight:700;line-height:1.3;padding:0 10px}#side .now{padding:8px 10px 18px;font-size:15px;line-height:1.5}
+#side ol{list-style:none;padding:0;margin:10px 0;position:relative}#side ol::before{content:"";position:absolute;left:24px;top:24px;bottom:24px;width:3px;background:light-dark(#cfc3ae,#4d463c)}
+#side li{position:relative}#side i{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:2px solid light-dark(#b9ab93,#6b6153);background:var(--side);color:var(--soft);font-style:normal;font-weight:700;font-size:15px}
+#side i.on{background:var(--btn);border-color:var(--btn);color:var(--onbtn)}#side [aria-current] i{background:var(--amber);color:#3a2c10;border-color:var(--amber)}
+main{padding:clamp(24px,4vw,56px) clamp(16px,5vw,72px) 72px}.v{max-width:760px;margin-inline:auto}.v[hidden]{display:none}
+.hh{padding:14px 10px 4px;font-size:15px;color:var(--soft)}#side .hl{display:none}#side .hp{min-height:40px}
+@media(max-width:860px){.hh{display:none}#side .hp{display:none}#side .hl{display:flex}#side .hl.cur{background:var(--bg);font-weight:700}body{display:block}#side{height:auto;z-index:2;border:0;border-bottom:1px solid var(--line);padding:12px 0 8px;overflow:visible}#side .t{font-size:17px;padding:0 16px}#side .now{display:none}
+#nav{display:flex;overflow-x:auto;padding:6px 12px 0;scrollbar-width:none}#nav>a,#nav li{flex:none}#side ol{display:flex;margin:0;flex:none}#side ol::before{left:20px;right:20px;top:23px;bottom:auto;width:auto;height:3px}#side li{padding:0}#side li a{padding:4px 7px}#side li span{display:none}#side li [aria-current] span{display:inline}#side a{min-height:44px;font-size:15px;gap:8px}}
+</style>
+<aside id="side"><p class="t">პირველი შეკვეთის რუკა</p><p class="now" id="now"></p><nav id="nav" aria-label="რუკა"></nav></aside>
+
+<style>
+.lead{color:var(--soft);font-size:19px;line-height:1.6;margin-top:10px}.sec{margin-top:40px}.sec>h2{margin-bottom:12px}.sec p+p{margin-top:12px}
+.tag{color:var(--soft);font-size:15px;margin-bottom:4px}
+.warn{background:light-dark(#f8e8c4,#3b311d);padding:16px 20px;border-radius:12px;margin-top:20px}
+.ord{display:grid;gap:10px}.ord button{display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 14px;text-align:start;padding:16px 18px;border:2px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);line-height:1.55}
+.ord button::before{content:"";box-sizing:border-box;width:22px;height:22px;margin-top:2px;border:2px solid var(--soft);border-radius:50%;grid-row:span 2}.ord [aria-pressed=true]{border-color:var(--link);background:var(--zone)}.ord [aria-pressed=true]::before{border:7px solid var(--link)}
+.ord button>b{display:block}.ord span{font-size:16px;color:var(--soft)}
+#biz{display:block;width:100%;min-height:50px;margin-top:6px;padding:10px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.dl{list-style:none;padding:0}.dl li{padding:12px 0;border-bottom:1px solid var(--line)}
+.check{display:flex;gap:14px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}.check input{appearance:none;flex:none;width:26px;height:26px;margin:1px 0 0;border:2px solid var(--soft);border-radius:7px;cursor:pointer}
+.check input:checked{border-color:var(--btn);background:var(--btn) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 13l5 5 9-11'/%3E%3C/svg%3E") center/18px no-repeat}.check input:checked+span{color:var(--soft)}
+#score{margin-top:16px;font-weight:600}.fg{margin-top:16px;padding:12px 16px;border:1px solid var(--line);border-radius:12px}
+.goal{background:var(--zone);border-radius:14px;padding:18px 20px;margin-top:40px}
+details{border:1px solid var(--line);border-radius:12px;margin-top:12px}summary{padding:14px 18px;font-weight:600;color:var(--link)}details>div{padding:0 18px 18px}
+.msg{white-space:pre-line;background:var(--zone);border-radius:12px;padding:16px 18px;font-size:16px}
+.copy{min-height:44px;padding:8px 18px;margin-top:12px;border:2px solid var(--link);border-radius:12px;background:none;color:var(--link);font-weight:600}
+.step{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:32px}.step a{display:grid;place-items:center;min-height:52px;padding:10px 24px;border-radius:12px;text-decoration:none;font-weight:700;border:2px solid var(--line)}.step a.go{background:var(--btn);border-color:var(--btn);color:var(--onbtn);margin-inline-start:auto}
+</style>
+<main>
+<section class="v" id="v-start">
+<h1 tabindex="-1">შენი ამოცანა</h1>
+<p class="lead">იპოვე ნამდვილი ბიზნესი, რომელსაც საიტი სჭირდება, და გაუკეთე landing page ისე, როგორც ნამდვილ შეკვეთას გააკეთებდი.</p>
+<div class="sec"><h2>როგორ მუშაობს</h2>
+<p>ერთ თვეში 4 პროექტს აკეთებ და ყველაზე ერთსა და იმავე 9 გაჩერებას გადიხარ: ბიზნესის არჩევიდან case study-მდე. მონიშვნები თითო შეკვეთისთვის ცალკე ინახება.</p>
+<p>პირველ სამში ბიზნესი ნამდვილია, კლიენტის როლს კი მენტორი თამაშობს. მეოთხეში კლიენტიც ნამდვილია. ყოველ შემდეგზე მენტორი ნაკლებად გეხმარება.</p><p><b>დიზაინს შენ აკეთებ, საიტს მენტორი აწყობს.</b></p>
+<p>როცა გაიჭედები, ჯერ თვითონ მოძებნე 20 წუთი. მერე მენტორს მისწერე: რა გინდოდა, რა სცადე და რა გამოვიდა.</p></div>
+<div class="sec"><h2>რომელ შეკვეთაზე მუშაობ?</h2><div class="ord" id="orders"></div>
+<p style="margin-top:18px"><label for="biz"><b>არჩეული ბიზნესი</b></label><input id="biz" autocomplete="off" placeholder="ჩაწერე სახელი, როცა აირჩევ"></p></div>
+<div class="sec"><h2>რა გექნება თვის ბოლოს</h2><ul><li>3 ახალი case study, აქედან ძლიერები პორტფოლიოში</li><li>აწყობილი, გახსნილი საიტები და არა მხოლოდ სურათები</li><li>შეთანხმებული შეკვეთა ნამდვილ კლიენტთან</li><li>უნარი, მთელი გზა <a href="#ready">დამოუკიდებლად</a> გაიარო</li></ul></div>
+<div class="sec"><h2>რას აბარებ თითო შეკვეთაზე</h2><p>ერთი Figma ფაილი, MuseumGeo-ს მსგავსი 6 გვერდით:</p><ul class="dl">
+<li><b>01 Research.</b> ბრიფი, პრობლემა, მომხმარებლები, კონკურენტები</li>
+<li><b>02 Site Map &amp; User Flow.</b> სექციები და მომხმარებლის გზა</li>
+<li><b>03 Wireframes.</b> ნაცრისფერი განლაგება ნამდვილი ტექსტით</li>
+<li><b>04 Design System.</b> ფერები, ტიპოგრაფია, კომპონენტები</li>
+<li><b>05 UI Screens.</b> desktop 1440 და mobile 390</li>
+<li><b>06 Case Study.</b> ამბავი პორტფოლიოსთვის</li></ul><p style="margin-top:14px">არ იცი, როგორ უნდა გამოიყურებოდეს? ნახე <a href="#ex">მაგალითი თავიდან ბოლომდე</a>.</p>
+<p class="warn"><b>სანამ ბიზნესი არ დაგთანხმდება, ეს კონცეფციაა.</b> პორტფოლიოში ასეც დააწერე და არ თქვა, რომ მათ დაგიკვეთეს. მათი ფოტოების გამოქვეყნებამდე ნებართვა ითხოვე ან სტოკის ფოტო ჩასვი.</p></div>
+<div class="step"><a class="go" href="#s1">დაიწყე: 1. არჩევა</a></div>
+</section>
+<div id="stages"></div>
+<section class="v" id="v-help" hidden><h1 tabindex="-1">დამხმარე გვერდები</h1><p class="lead">გახსენი მაშინ, როცა გაჩერებაზე დაგჭირდება. ყველაფრის წინასწარ წაკითხვა საჭირო არ არის.</p><div class="hub" id="hub"></div></section>
+
+<style>
+.pics{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:18px;align-items:start;margin-top:14px}.pics figure,.pair figure{margin:0}figcaption{font-size:15px;color:var(--soft);margin-bottom:6px}
+.mk{background:#fffaf7;color:#3b2430;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:13px;line-height:1.45}.mk u{display:inline-block;text-decoration:none;background:#a8325a;color:#fff;border-radius:7px;padding:7px 12px;font-weight:700}
+.mk>*{padding:12px 16px}.mk .n{display:flex;justify-content:space-between;align-items:center}.mk .n b{font-size:15px}.mk .h{display:grid;grid-template-columns:1.2fr 1fr;gap:14px;align-items:center;background:#f9dfe2;padding-block:20px}.mk .h strong{display:block;font-size:21px;line-height:1.2;margin-bottom:6px}.mk .h p{margin-bottom:10px}
+.mk svg{display:block;width:100%;height:auto}.mk .c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.mk .c div,.mk .e div{min-width:0}.mk .pic{background:#f3e3d8;border-radius:7px;padding:6px;margin-bottom:5px}.mk .e{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;background:#f4ede6}.mk .z{background:#5a2540;color:#fff}
+.mk.m .h,.mk.m .c,.mk.m .e{grid-template-columns:minmax(0,1fr)}.mk.m .c>div{display:flow-root}.mk.m .c .pic{float:left;width:58px;margin:0 10px 0 0}.mk.m .h strong{font-size:19px}
+.mk.w,.mk.w .h,.mk.w .e{background:#f1f1f1;color:#444}.mk.w .h,.mk.w .e{background:#e4e4e4}.mk.w u{background:#777}.mk.w .z{background:#6b6b6b}.mk.w svg{visibility:hidden}.mk.w .pic{background:linear-gradient(to top right,#0000 49.4%,#999 49.6% 50.4%,#0000 50.6%),#d0d0d0}
+.flow{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:14px}.flow span{position:relative;padding:10px 14px;border-radius:10px;background:var(--zone);font-size:16px}.flow span:not(:last-child)::after{content:"→";position:absolute;right:-21px;color:var(--ink)}.flow .e{background:var(--btn);color:var(--onbtn)}.ds{display:flex;gap:10px}.ds i{flex:1;height:64px;border-radius:10px;border:1px solid var(--line)}
+.kv{margin:0}.kv dt{font-weight:700;margin-top:14px}.kv dd{margin:2px 0 0}
+.chat{display:grid;gap:10px}.chat p{max-width:85%;padding:12px 16px;border-radius:14px;background:var(--zone);margin:0}.chat p+p{margin:0}.chat .me{justify-self:end;background:light-dark(#dfeae3,#263a33)}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a,.hub a{border:1px solid var(--line);border-radius:12px;padding:10px 16px;text-decoration:none;font-weight:600}.hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}.hub a{padding:16px 18px}.hub span{display:block;font-weight:400;font-size:16px;color:var(--soft);line-height:1.5}
+@media(max-width:600px){.pics,.hub{grid-template-columns:minmax(0,1fr)}.pics .m{max-width:230px}}
+</style>
+<section class="v" id="v-ready" hidden><h1 tabindex="-1">მზად ხარ დამოუკიდებლად?</h1><p class="lead">ეს სია აღწერს, რას აკეთებს დიზაინერი პროექტზე თავიდან ბოლომდე. მონიშნე მხოლოდ ის, რაც მენტორის დახმარების გარეშე გააკეთე.</p><div class="sec" id="rd"></div><p class="tag" style="margin-top:12px">მონიშვნები მიმდინარე შეკვეთისთვის ინახება. შეადარე პირველი და მესამე შეკვეთა.</p><div class="goal"><h3>როგორ წაიკითხო შედეგი</h3><p>მე-3 შეკვეთაზე მინიმუმ 8 მონიშვნა გჭირდება, რომ ნამდვილი კლიენტი მშვიდად აიღო. რაც ცარიელი დარჩა, იმაზე მენტორთან ერთად ივარჯიშე.</p></div></section>
+<section class="v" id="v-ex" hidden><h1 tabindex="-1">მაგალითი თავიდან ბოლომდე</h1><p class="lead">ყვავილების მაღაზია „მინდორი“. ბიზნესი გამოგონილია, რომ ნახო, როგორ გამოიყურება თითო გაჩერების შედეგი.</p>
+<div class="sec"><h2>1. არჩევა: რა დავინახე</h2><p>„მინდორი“ თაიგულებს Instagram-ში ყიდის. საიტი არ აქვს. კომენტარებში სულ სამ რამეს ეკითხებიან: რა ღირს, დღესვე მოიტანთ თუ არა და სად ხართ.</p><p><b>დასკვნა:</b> ხალხს ყიდვა უნდა, მაგრამ პასუხს ელოდება. საიტმა ეს სამი პასუხი მაშინვე უნდა მისცეს.</p></div>
+<div class="sec"><h2>2. ბრიფი: საუბარი</h2><div class="chat">
+<p class="me">რა უნდა გააკეთოს ადამიანმა საიტზე?</p><p>ლამაზი საიტი გვინდა, თანამედროვე.</p>
+<p class="me">გასაგებია. და როცა შემოვა, რას გააკეთებს: შეგიკვეთავთ, დაგირეკავთ თუ მაღაზიაში მოვა?</p><p>შეკვეთა მოგვწეროს. ახლა ნახევარი ფასს კითხულობს და ქრება.</p>
+<p class="me">ყველაზე ხშირად ვინ ყიდულობს და როდის?</p><p>ძირითადად ბოლო წუთს, დაბადების დღეზე. ტელეფონიდან.</p></div>
+<p style="margin-top:16px">პირველი პასუხი ბუნდოვანი იყო. მეორე კითხვამ ნამდვილი მიზანი გამოაჩინა: <b>მეტი შეკვეთა ტელეფონიდან, სწრაფად.</b></p></div>
+<div class="sec"><h2>მზა ბრიფი</h2><div class="msg">ბიზნესი: „მინდორი“, თაიგულები თბილისში
+მიზანი: ადამიანმა 1 წუთში აირჩიოს თაიგული და შეკვეთა მოგვწეროს
+აუდიტორია: საჩუქარს ბოლო წუთს ყიდულობს, ტელეფონიდან
+მთავარი ღილაკი: „აირჩიე თაიგული“
+სექციები: მთავარი ეკრანი, 3 თაიგული ფასით, როგორ შეუკვეთო, ხშირი კითხვები, კონტაქტი
+მასალა კლიენტისგან: ლოგო, 6 ფოტო, ფასები, მიწოდების პირობები
+ჩაბარება: Figma ფაილი, desktop და mobile
+ვადა: 7 დღე მასალის მიღებიდან
+შესწორება: 2 რაუნდი
+არ შედის: ლოგოს შექმნა, ფოტოების გადაღება</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>3. სტრუქტურა</h2><p>ერთი გვერდი, 5 სექცია და ერთი მთავარი გზა:</p><div class="flow"><span>Instagram-ის ბმული</span><span>მთავარი ეკრანი</span><span>თაიგული და ფასი</span><span>შეკვეთის ფორმა</span><span class="e">შეკვეთა მიღებულია</span></div><p style="margin-top:14px"><b>თუ 18:00-ს გადასცდა:</b> ფორმა ეუბნება, რომ მიწოდება ხვალ იქნება, და შეკვეთა მაინც გრძელდება.</p></div>
+<div class="sec"><h2>4. ესკიზი</h2><p>ტექსტი ნამდვილია, ფერი არ არის. კლიენტი მხოლოდ თანმიმდევრობას უყურებს.</p><div class="pics" data-mk="w"></div></div>
+<div class="sec"><h2>5. დიზაინ სისტემა</h2><div class="ds"><i style="background:#fffaf7"></i><i style="background:#f9dfe2"></i><i style="background:#a8325a"></i><i style="background:#5a2540"></i><i style="background:#3b2430"></i></div><p style="margin-top:12px">ფონი, ნაზი ვარდისფერი, აქცენტი, მუქი ზოლი და ტექსტი. ერთი შრიფტი: Noto Sans Georgian. კომპონენტები: ღილაკი, თაიგულის ბარათი, ნაბიჯი, კითხვა, header და footer.</p></div>
+<div class="sec"><h2>6. ეკრანები</h2><p>განლაგება იგივე დარჩა. დაემატა ფერი, შრიფტი და სურათი.</p><div class="pics" data-mk=""></div></div>
+<div class="sec"><h2>7. ჩვენება: როგორ ავხსენი</h2><ul>
+<li><b>სათაურში „დღესვე“ წერია,</b> რადგან მყიდველი ბოლო წუთს ეძებს.</li>
+<li><b>ფასები მაშინვე ჩანს,</b> რადგან ახლა ფასს კითხულობენ და ქრებიან.</li>
+<li><b>მხოლოდ 3 თაიგულია,</b> რომ არჩევა სწრაფი იყოს.</li>
+<li><b>ღილაკი ერთი ფერისაა ყველგან</b> და ეს ფერი სხვა არაფერზე მეორდება.</li></ul></div>
+<div class="sec"><h2>7. შესწორება</h2><dl class="kv"><dt>კლიენტმა თქვა: „რაღაც ცარიელია“</dt><dd>ვკითხე, რომელი ნაწილი. აღმოჩნდა, რომ მიწოდების საათები აკლდა. სექციას დავუმატე ერთი წინადადება.</dd><dt>კლიენტმა თქვა: „20 თაიგული დავდოთ“</dt><dd>ავუხსენი, რომ არჩევა გართულდება. შევთანხმდით: 3 მთავარ გვერდზე, დანარჩენი Instagram-ის ბმულით.</dd></dl></div>
+<div class="sec"><h2>8. ჩაბარება და აწყობა</h2><p>დეველოპერს გადავეცი ფაილი, 4 სურათი და ერთი განმარტება: 18:00-ის მერე ფორმის ტექსტი იცვლება. აწყობილ საიტზე ვიპოვე 2 განსხვავება: mobile-ზე ღილაკი ვიწრო იყო და სექციებს შორის დაშორება აკლდა.</p></div>
+<div class="sec"><h2>9. Case study-ს ტექსტი</h2><div class="msg">„მინდორი“: თაიგული ერთ წუთში (კონცეფცია)
+
+პრობლემა. მაღაზია Instagram-ში ყიდის. ფასს და მიწოდებას ყოველი მყიდველი ცალკე კითხულობს და პასუხს ელოდება.
+
+რა გავაკეთე. ერთგვერდიანი საიტი, სადაც ფასი, მიწოდება და შეკვეთის გზა მაშინვე ჩანს. ჯერ mobile ავაწყე, რადგან მყიდველი ტელეფონიდან შემოდის.
+
+მთავარი გადაწყვეტილება. 20 თაიგულის ნაცვლად 3 ვაჩვენე, რომ არჩევა სწრაფი იყოს.
+
+რა ვისწავლე. „ლამაზი საიტი“ მიზანი არ არის. ნამდვილი მიზანი მეორე კითხვამ გამოაჩინა.</div></div></section>
+
+<style>
+#bars div{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr) 68px;gap:12px;align-items:center;padding:7px 0}#bars i{display:block;height:18px;border-radius:5px;background:var(--btn)}#bars .r i{background:var(--amber)}#bars b{text-align:end}
+#hrs{width:100%;accent-color:var(--btn);height:44px}
+</style>
+<section class="v" id="v-plan" hidden><h1 tabindex="-1">დაგეგმვა</h1><p class="lead">გეგმა ბრიფის შემდეგ დგება და დიზაინამდე. 15 წუთი სჭირდება.</p>
+<div class="sec"><h2>რამდენი საათი გაქვს ამ შეკვეთაზე?</h2><label for="hrs"><b id="hv"></b></label><input type="range" id="hrs" min="6" max="40" step="1"><div id="bars"></div><p id="hn" style="margin-top:12px"></p><p class="tag" style="margin-top:8px">განაწილება საორიენტაციოა. პირველი შეკვეთის მერე შენს ნამდვილ დროს დაეყრდენი.</p></div>
+<div class="sec"><h2>როგორ შეადგინო გეგმა</h2><ol style="padding-inline-start:22px"><li>ჩაწერე ბოლო ვადა და იქიდან უკან დაითვალე.</li><li>ყველა საქმე 1–2 საათიან ნაწილებად დაყავი. „დიზაინი“ საქმე არ არის, „მთავარი ეკრანი mobile-ზე“ კი.</li><li>ჩასვი დღეები, როცა კლიენტის პასუხს ელოდები.</li><li>დროის მეხუთედი თავისუფალი დატოვე. ყოველთვის გამოგადგება.</li><li>ყოველი დღის ბოლოს შეადარე: რა დავგეგმე და რა გავაკეთე.</li></ol></div>
+<div class="sec"><h2>გეგმის შაბლონი</h2><div class="msg">შეკვეთა: ...
+ჩაბარების დღე: ...
+კლიენტს დიზაინს ვაჩვენებ: ...
+
+დღე 1: ... (_ სთ) → შედეგი: ...
+დღე 2: ... (_ სთ) → შედეგი: ...
+დღე 3: ... (_ სთ) → შედეგი: ...
+დღე 4: ... (_ სთ) → შედეგი: ...
+დღე 5: ... (_ სთ) → შედეგი: ...
+დღე 6: ... (_ სთ) → შედეგი: ...
+დღე 7: სათადარიგო დრო და ჩაბარება
+
+კლიენტისგან მჭირდება: ... (როდის: ...)
+რამ შეიძლება შემაფერხოს: ...</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>თუ ვერ ეტევი</h2><ul><li>ჯერ სექციების რაოდენობა შეამცირე. ხარისხი არ შეამცირო.</li><li>mobile ვერსია და შემოწმება არ გამოტოვო.</li><li>ახალი ვადა კლიენტს იმავე დღეს მისწერე, როცა მიხვდი.</li></ul></div>
+<div class="sec"><h2>AI დაგეხმარება</h2><div class="msg">აი ჩემი ბრიფი: [ჩასვი]. მაქვს [რამდენი] საათი და [რამდენი] დღე.
+დაყავი სამუშაო 1–2 საათიან საქმეებად და გაანაწილე დღეებზე.
+დროის 20% სათადარიგოდ დატოვე.
+ცალკე ჩამოწერე, რა მჭირდება კლიენტისგან და რომელ დღემდე.
+თუ არ ეტევა, მითხარი პირდაპირ და შემომთავაზე, რა შევამცირო.</div><button type="button" class="copy">კოპირება</button></div></section>
+
+<style>
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.pair figure>div{background:#fff;color:#2b2b2b;border:1px solid var(--line);border-radius:10px;padding:18px;min-height:170px;font-size:14px;line-height:1.5}.pair figcaption b{color:var(--ink)}.pair u{display:inline-block;text-decoration:none;border-radius:8px;padding:9px 14px;font-weight:700;background:#2f5fa8;color:#fff}
+.tb{width:100%;border-collapse:collapse;margin-top:8px}.tb td,.tb th{text-align:start;padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+@media(max-width:480px){.pair{grid-template-columns:minmax(0,1fr)}.pair figure>div{min-height:0}}
+</style>
+<section class="v" id="v-rules" hidden><h1 tabindex="-1">დიზაინის წესები</h1><p class="lead">ამ წესებით გვერდი უკვე მოწესრიგებულად გამოიყურება. დაარღვიე მხოლოდ მაშინ, როცა იცი, რატომ.</p>
+<div class="sec"><h2>იერარქია: თვალმა იცოდეს, საიდან დაიწყოს</h2><p>ერთ ეკრანზე ერთი მთავარი რამ უნდა იყოს. ის ყველაზე დიდია, დანარჩენი აშკარად პატარა.</p><div class="pair"><figure><figcaption>სუსტი: ყველაფერი ერთნაირია</figcaption><div><b>თაიგული დღესვე</b><br><b>მოგვწერე მისამართი და მივიტანთ</b><br><b>ფასი 45 ლარიდან</b><br><b>აირჩიე თაიგული</b></div></figure><figure><figcaption><b>კარგი:</b> სათაური, ახსნა, ღილაკი</figcaption><div><b style="font-size:23px;line-height:1.2;display:block">თაიგული დღესვე</b><span style="display:block;margin:6px 0 14px">მოგვწერე მისამართი და მივიტანთ. 45 ლარიდან.</span><u>აირჩიე თაიგული</u></div></figure></div></div>
+<div class="sec"><h2>დაშორება: ახლოს ის, რაც ერთად არის</h2><p>ერთი ჯგუფის შიგნით მცირე დაშორებაა, ჯგუფებს შორის დიდი. გამოიყენე მხოლოდ 8, 16, 24, 32, 48, 64, 96.</p><div class="pair"><figure><figcaption>სუსტი: ყველგან ერთნაირი</figcaption><div><p style="margin:0 0 14px"><b>მიწოდება</b></p><p style="margin:0 0 14px">თბილისში, დღესვე</p><p style="margin:0 0 14px"><b>გადახდა</b></p><p style="margin:0">ნაღდით ან გადარიცხვით</p></div></figure><figure><figcaption><b>კარგი:</b> ორი ჯგუფი ჩანს</figcaption><div><p style="margin:0"><b>მიწოდება</b></p><p style="margin:0 0 26px">თბილისში, დღესვე</p><p style="margin:0"><b>გადახდა</b></p><p style="margin:0">ნაღდით ან გადარიცხვით</p></div></figure></div></div>
+<div class="sec"><h2>კონტრასტი: ტექსტი ძალისხმევის გარეშე უნდა იკითხებოდეს</h2><p>ტექსტსა და ფონს შორის მინიმუმ 4.5:1, დიდ სათაურზე 3:1. შეამოწმე WebAIM-ზე.</p><div class="pair"><figure><figcaption>სუსტი: ღია ნაცრისფერი, ორი მთავარი ღილაკი</figcaption><div style="color:#bbb">მიწოდება უფასოა თბილისში.<br><br><u>შეკვეთა</u> <u style="background:#c0392b;margin-top:8px">დარეკვა</u></div></figure><figure><figcaption><b>კარგი:</b> მუქი ტექსტი, ერთი მთავარი ღილაკი</figcaption><div>მიწოდება უფასოა თბილისში.<br><br><u>შეკვეთა</u> <u style="background:none;color:#2f5fa8;margin-top:8px">დარეკვა</u></div></figure></div></div>
+<div class="sec"><h2>ზომები, საიდანაც იწყებ</h2><table class="tb"><tr><th></th><th>Desktop</th><th>Mobile</th></tr><tr><td>მთავარი სათაური</td><td>48–64</td><td>32–40</td></tr><tr><td>სექციის სათაური</td><td>32–40</td><td>24–28</td></tr><tr><td>ტექსტი</td><td>16–18</td><td>16–18</td></tr><tr><td>სექციის ზედა და ქვედა დაშორება</td><td>80–120</td><td>48–64</td></tr><tr><td>კონტენტის სიგანე</td><td>1200-მდე</td><td>კიდეებზე 16–20</td></tr><tr><td>ღილაკის სიმაღლე</td><td>48</td><td>48</td></tr></table><p style="margin-top:12px">სტრიქონის სიმაღლე: ტექსტზე 150–160%, სათაურზე 110–125%. სტრიქონში 45–75 ასოა მოსახერხებელი.</p></div>
+<div class="sec"><h2>ფერი</h2><ul><li>დაიწყე ბიზნესის ლოგოდან ან პროდუქტის ფოტოდან.</li><li>დაახლოებით 60% ფონია, 30% მეორე ფერი, 10% აქცენტი.</li><li>აქცენტი მხოლოდ იმაზე დადე, რასაც აჭერენ.</li><li>სუფთა შავის ნაცვლად ძალიან მუქი ფერი აიღე.</li></ul></div>
+<div class="sec"><h2>შრიფტი</h2><ul><li>ერთი შრიფტი საკმარისია, ორი მაქსიმუმია.</li><li>აიღე ისეთი, რომელსაც ქართული ასოები აქვს. Google Fonts-ში ენის ფილტრით მოძებნე.</li><li>შეამოწმე ყველა სისქე ქართულად: ზოგს მხოლოდ ერთი აქვს.</li><li>ქართული სიტყვა გრძელია. ღილაკი და მენიუ ნამდვილი ტექსტით შეამოწმე.</li></ul></div>
+<div class="sec"><h2>ფოტო</h2><ul><li>ნამდვილი პროდუქტის ფოტო სტოკისას ჯობია, თუ ხარისხი კარგია.</li><li>ყველა ფოტოს ერთნაირი განათება და პროპორცია ჰქონდეს.</li><li>ფოტოზე ტექსტს ნუ დაადებ, თუ ქვემოთ ერთგვაროვანი ფონი არ არის.</li></ul></div>
+<div class="sec"><h2>რა სექციებისგან შედგება landing page</h2><dl class="kv"><dt>მთავარი ეკრანი</dt><dd>რას ყიდი, ვისთვის და რა ვქნა შემდეგ</dd><dt>პროდუქტი ან სერვისი</dt><dd>3–6 არჩევანი, თუ შეიძლება ფასით</dd><dt>როგორ მუშაობს</dt><dd>3 ნაბიჯი შეკვეთიდან მიღებამდე</dd><dt>რატომ გენდონ</dt><dd>ნამდვილი შეფასება, გამოცდილება, ფოტო. თუ არ არსებობს, სექცია არ დადო</dd><dt>ხშირი კითხვები</dt><dd>რასაც კომენტარებში ეკითხებიან</dd><dt>ბოლო მოწოდება და კონტაქტი</dt><dd>იგივე მთავარი ღილაკი, მისამართი, საათები, ტელეფონი</dd></dl></div>
+<div class="sec"><h2>ხარისხის შემოწმება ჩაბარებამდე</h2><p>მონიშვნები მიმდინარე შეკვეთისთვის ინახება.</p><div id="qa"></div></div></section>
+
+<section class="v" id="v-figma" hidden><h1 tabindex="-1">მუშაობა Figma-ში</h1><p class="lead">მოწესრიგებული ფაილი შენც გიჩქარებს მუშაობას და კლიენტის ნდობასაც ზრდის.</p>
+<div class="sec"><h2>ფაილის 6 გვერდი</h2><p>MuseumGeo-ს სტრუქტურა კარგია, ყოველ პროექტში ის გაიმეორე.</p><dl class="kv">
+<dt>01 Research</dt><dd>ბრიფი, პრობლემა და გადაწყვეტა, 1–2 persona, 3 კონკურენტი, რეფერენსები</dd>
+<dt>02 Site Map &amp; User Flow</dt><dd>landing page-ზე პატარაა: სექციების სია და ერთი მთავარი გზა</dd>
+<dt>03 Wireframes</dt><dd>desktop და mobile გვერდიგვერდ, ნამდვილი სათაურებით</dd>
+<dt>04 Design System</dt><dd>მხოლოდ ის, რასაც იყენებ: 3–5 ფერი, 5–6 ტექსტის სტილი, 5–8 კომპონენტი</dd>
+<dt>05 UI Screens</dt><dd>საბოლოო ეკრანები, ფორმის შეცდომა და წარმატება</dd>
+<dt>06 Case Study</dt><dd>1920 სიგანის სექციები, თითო ცალკე ექსპორტისთვის</dd></dl>
+<p style="margin-top:14px">MuseumGeo მრავალგვერდიანი იყო. landing-ზე იგივე 6 გვერდი 1 კვირაში უნდა მოასწრო, ამიტომ თითო უფრო მოკლეა.</p></div>
+<div class="sec"><h2>აწყობის თანმიმდევრობა</h2><p>შიგნიდან გარეთ. ჯერ პატარა ნაწილი, მერე დიდი.</p><ol style="padding-inline-start:22px;margin-top:10px"><li>ფერები და ტექსტის სტილები</li><li>ღილაკი: ტექსტი, <b>Shift+A</b>, padding, კომპონენტად ქცევა</li><li>ბარათი: სურათი, სათაური, ფასი</li><li>სექცია: შიგნით Container, მაქსიმუმ 1200 სიგანით, ცენტრში</li><li>გვერდი: სექციები ვერტიკალურ auto layout-ში, Hug სიმაღლით</li></ol></div>
+<div class="sec"><h2>Hug, Fill, Fixed</h2><dl class="kv"><dt>Hug</dt><dd>ზომა შიგთავსის მიხედვით იცვლება. ღილაკი, ბარათის სიმაღლე.</dd><dt>Fill</dt><dd>მთელ თავისუფალ ადგილს იკავებს. ტექსტი ბარათში, სექცია გვერდზე.</dd><dt>Fixed</dt><dd>ზომა არ იცვლება. ხატულა, გვერდის სიგანე 1440 ან 390.</dd></dl><p style="margin-top:12px">თუ ტექსტი ბარათიდან გადის, ჯერ ბარათის სიმაღლე შეამოწმე: Hug უნდა იყოს.</p></div>
+<div class="sec"><h2>mobile ვერსია</h2><ul><li>გააკეთე ახალი 390 სიგანის frame. დაპატარავებული desktop mobile არ არის.</li><li>სვეტები ერთმანეთის ქვეშ დააწყე.</li><li>სათაური შეამცირე, ტექსტი არა.</li><li>მთავარი ღილაკი სქროლის გარეშე უნდა ჩანდეს.</li><li>ტელეფონზე Figma-ს აპით გახსენი და თითით სცადე.</li></ul></div>
+<div class="sec"><h2>კლავიშები, რომლებიც დროს ზოგავს</h2><table class="tb"><tr><td>Auto layout</td><td>Shift + A</td></tr><tr><td>კომპონენტის შექმნა</td><td>Ctrl + Alt + K</td></tr><tr><td>ასლი</td><td>Ctrl + D</td></tr><tr><td>დაშორების ნახვა</td><td>მონიშნე, დააჭირე Alt და მიიტანე მაუსი</td></tr><tr><td>შიგნით შესვლა</td><td>Enter</td></tr><tr><td>გარეთ გამოსვლა</td><td>Shift + Enter</td></tr></table><p style="margin-top:10px">Mac-ზე Ctrl-ის ნაცვლად Cmd არის, Alt-ის ნაცვლად Option.</p></div>
+<div class="sec"><h2>ჩაბარებამდე ფაილში</h2><ul><li>„Frame 427“ აღარსად წერია, სახელები გასაგებია</li><li>ყველა ღილაკი ერთი კომპონენტიდან არის</li><li>ბმული „ნახვის“ უფლებით იხსნება. ინკოგნიტო ფანჯარაში შეამოწმე</li><li>სურათები ცალკე ექსპორტირებულია: ფოტო JPG-ად, ლოგო და ხატულა SVG-ად</li></ul></div></section>
+
+<section class="v" id="v-deal" hidden><h1 tabindex="-1">შეთანხმება და ფასი</h1><p class="lead">უფასო შეკვეთასაც სჭირდება პირობები. ასე ორივე მხარემ იცის, რა მოხდება.</p>
+<div class="sec"><h2>პირველი ზარი, 15 წუთი</h2><ol style="padding-inline-start:22px"><li><b>2 წუთი:</b> ვინ ხარ და რატომ დაუკავშირდი</li><li><b>8 წუთი:</b> კითხვები. ის უფრო მეტს ლაპარაკობს, შენ იწერ</li><li><b>3 წუთი:</b> შენი სიტყვებით გაიმეორე, რა გაიგე</li><li><b>2 წუთი:</b> შემდეგი ნაბიჯი და თარიღი</li></ol><p style="margin-top:12px">ფასს ან ვადას ზარზე ნუ დაპირდები. უთხარი: „დღეს დავთვლი და საღამოს მოგწერთ“.</p></div>
+<div class="sec"><h2>შეთანხმების ტექსტი</h2><p>გაუგზავნე მესიჯით და სთხოვე, „თანახმა ვარ“ მოგწეროს.</p><div class="msg" style="margin-top:12px">გამარჯობა! ვწერ, რაზეც შევთანხმდით:
+
+რას ვაკეთებთ: ერთგვერდიანი საიტის დიზაინი და აწყობა, desktop და mobile
+რას იღებთ: მომუშავე საიტი და Figma ფაილი
+რა არ შედის: ...
+ვადა: ... დღე მას შემდეგ, რაც მასალას მივიღებ
+თქვენგან მჭირდება: ლოგო, ფოტოები, ტექსტი, ფასები, ...-მდე
+შესწორება: 2 რაუნდი
+ფასი: უფასოდ / ... ლარი
+სანაცვლოდ: ნამუშევარს პორტფოლიოში დავდებ და გთხოვთ მოკლე შეფასებას
+
+თუ ყველაფერი სწორია, მომწერეთ „თანახმა ვარ“ და ვიწყებ.</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>რას იღებ უფასო შეკვეთისგან</h2><p>ნამუშევარს პორტფოლიოში, შეფასებას და რეკომენდაციას. ეს სამი თავიდანვე შეათანხმე.</p></div>
+<div class="sec"><h2>როგორ დათვალო ფასი</h2><div class="msg">ფასი = საათები × საათის ღირებულება + 20% სათადარიგო
+
+მაგალითი დათვლისთვის: 20 სთ × 15 ₾ = 300 ₾, + 20% = 360 ₾</div><ul style="margin-top:12px"><li>15 ₾ მხოლოდ მაგალითია. შენი ციფრი მენტორთან ერთად აირჩიე.</li><li>საათები წინა შეკვეთებიდან აიღე. ამიტომ დრო პირველივე დღიდან ჩაინიშნე.</li><li>თანხის ნახევარი დაწყებამდე აიღე, ნახევარი ჩაბარებისას.</li><li>თუ ძვირია მისთვის, სამუშაო შეამცირე და არა საათის ფასი.</li></ul></div>
+<div class="sec"><h2>როცა სამუშაო იზრდება</h2><p>ჰკითხე საკუთარ თავს: ეს ბრიფში წერია? თუ კი, შესწორებაა. თუ არა, ახალი სამუშაოა, ცალკე ვადით და ფასით.</p></div>
+<div class="sec"><h2>როდის თქვა უარი</h2><ul><li>წერილობით შეთანხმებაზე უარს ამბობს</li><li>მიზანს ვერ ამბობს და „თვითონ მოიფიქრეო“ გეუბნება</li><li>სხვისი საიტის ზუსტ ასლს ითხოვს</li><li>უხეშად გელაპარაკება უკვე პირველ საუბარში</li></ul></div>
+<p class="warn">კლიენტის პაროლები არ აიღო. ფოტო და შრიფტი მხოლოდ ისეთი გამოიყენე, რომლის უფლებაც გაქვს. დიდ თანხაზე შეთანხმებას მესიჯი აღარ ყოფნის: ხელშეკრულება იურისტს აჩვენე.</p></section>
+
+<section class="v" id="v-live" hidden><h1 tabindex="-1">დეველოპერთან მუშაობა</h1><p class="lead">შენს დიზაინს მენტორი აწყობს როგორც დეველოპერი. შენი საქმეა, ისე გადასცე, რომ გამოცნობა არ დასჭირდეს.</p>
+<div class="sec"><h2>რას გადასცემ</h2><ul><li>Figma ფაილი desktop და mobile ვერსიით, რედაქტირების ან Dev Mode-ის წვდომით</li><li>ღილაკის ყველა მდგომარეობა: ჩვეულებრივი, მაუსის მიტანისას, დაჭერილი, გათიშული</li><li>ფორმა: ცარიელი, შევსებული, შეცდომა, წარმატება</li><li>სურათები: ფოტო JPG ან WebP, ლოგო და ხატულა SVG</li><li>საბოლოო ტექსტი, უკვე შემოწმებული</li><li>სად მიდის თითო ღილაკი და ბმული</li><li>სად უნდა მოვიდეს შეკვეთა: მეილზე, WhatsApp-ში თუ სხვაგან</li></ul></div>
+<div class="sec"><h2>გადაცემის მესიჯი</h2><div class="msg">პროექტი: ...
+Figma: ...
+საბოლოო ეკრანები: გვერდი „05 UI Screens“
+მთავარი ქმედება: ...
+ფორმა იგზავნება: ...
+რა მოძრაობს: ... (ან არაფერი)
+ტელეფონზე განსხვავდება: ...
+ჯერ არ მაქვს: ...
+კლიენტს მზა საიტს დავპირდი: ... (თარიღი)</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>ვადა წინასწარ შეათანხმე</h2><p>კლიენტს თარიღს მხოლოდ მას შემდეგ ეუბნები, რაც დეველოპერმა დაადასტურა. აწყობას და შემოწმებას თავისი დღეები სჭირდება.</p></div>
+<div class="sec"><h2>როგორ შეამოწმო აწყობილი საიტი</h2><ul><li>გახსენი დიზაინი და საიტი გვერდიგვერდ, იმავე სიგანეზე</li><li>შეადარე დაშორებები, შრიფტის ზომები და ფერები</li><li>დააჭირე ყველა ღილაკს და ბმულს</li><li>გაგზავნე სატესტო შეკვეთა და ნახე, მივიდა თუ არა</li><li>გახსენი ნამდვილ ტელეფონზე</li><li>ნახე, როგორ იქცევა გრძელი ტექსტი</li></ul><p style="margin-top:12px">განსხვავებები ერთ სიად მისწერე: სად, როგორ უნდა იყოს, როგორ არის და სქრინშოტი. „რაღაც ისე არ არის“ არ კმარა.</p></div>
+<div class="sec"><h2>თუ ამბობს „ეს რთულია“</h2><p>ჰკითხე, რა არის მარტივი ალტერნატივა და რამდენ დროს ზოგავს. მიზანი შეინარჩუნე, ფორმა შეცვალე.</p></div>
+<p class="warn">სანამ ბიზნესი არ დაგთანხმდება, საიტზე „კონცეფცია“ უნდა ეწეროს.</p></section>
+
+<section class="v" id="v-port" hidden><h1 tabindex="-1">Case study და პორტფოლიო</h1><p class="lead">Case study აჩვენებს არა მხოლოდ სურათს, არამედ იმას, როგორ ფიქრობ. ამის გამო გირჩევს კლიენტი.</p>
+<div class="sec"><h2>Case study-ს აგებულება</h2><p>MuseumGeo-ს „06 Case Study“ გვერდს ჰგავს. თითო სექცია ცალკე ფრეიმია, 1920 სიგანით.</p><dl class="kv">
+<dt>1. ყდა</dt><dd>სახელი, ერთი წინადადება და საუკეთესო ეკრანი</dd>
+<dt>2. მოკლედ</dt><dd>როლი, ვადა, რა გააკეთე, კონცეფციაა თუ კლიენტის პროექტი</dd>
+<dt>3. პრობლემა</dt><dd>რა უშლიდა ხელს ბიზნესს. ციფრი მხოლოდ ნამდვილი</dd>
+<dt>4. მომხმარებელი</dt><dd>ვინ არის და რა უნდა, 1–2 persona</dd>
+<dt>5. სტრუქტურა</dt><dd>sitemap და user flow, დიდი და წასაკითხი</dd>
+<dt>6. ესკიზიდან დიზაინამდე</dt><dd>ერთი ეკრანი გვერდიგვერდ</dd>
+<dt>7. გადაწყვეტილებები</dt><dd>2–3 დეტალი ახლოდან და მიზეზი. <b>ეს ყველაზე მნიშვნელოვანი სექციაა</b></dd>
+<dt>8. დიზაინ სისტემა</dt><dd>ფერი, შრიფტი, კომპონენტები ერთ სექციად</dd>
+<dt>9. საბოლოო ეკრანები</dt><dd>desktop და mobile mockup-ში</dd>
+<dt>10. შედეგი</dt><dd>მზა საიტის ბმული, კლიენტის სიტყვები, რა ისწავლე, კონტაქტი</dd></dl>
+<p style="margin-top:14px">მე-7 სექციას ყველაზე ხშირად ტოვებენ. მაგალითი: „ფასი პირველივე ეკრანზეა, რადგან კომენტარებში ყველაზე ხშირად ამას კითხულობენ“. ტექსტის ნიმუში <a href="#ex">მაგალითის</a> ბოლოშია.</p></div>
+<div class="sec"><h2>რომელი პროექტი ჩადო</h2><ul><li>პირველი ის დადე, რომელიც სასურველი კლიენტის ბიზნესს ჰგავს.</li><li>სუსტი ნამუშევარი არ ჩადო. 2 ძლიერი 4 საშუალოს ჯობია.</li></ul></div>
+<div class="sec"><h2>სურათები</h2><ul><li>ყდაზე აჩვენე ტელეფონი და ლეპტოპი უბრალო ფონზე, პროექტის ფერში.</li><li>ტექსტი სურათზე ტელეფონიდანაც უნდა იკითხებოდეს.</li><li>მზა mockup მოძებნე Figma Community-ში და ლიცენზია შეამოწმე.</li><li>ყველა პროექტის ყდა ერთ სტილში გააკეთე.</li></ul></div>
+<div class="sec"><h2>სად დადო</h2><dl class="kv"><dt>Behance</dt><dd>პირველი ადგილი. უფასოა და გრძელ პროექტს კარგად აჩვენებს.</dd><dt>Instagram</dt><dd>აქ არიან პატარა ბიზნესები. პროექტი 5–7 სლაიდად დაყავი.</dd><dt>შენი საიტი</dt><dd>როცა 2–3 ნამუშევარი გექნება. ერთი გვერდი საკმარისია.</dd></dl></div>
+<div class="sec"><h2>პროფილის ტექსტი</h2><div class="msg">ვაკეთებ ერთგვერდიან საიტებს პატარა ბიზნესისთვის.
+რომ კლიენტმა მაშინვე ნახოს ფასი და შეგიკვეთოს.
+თბილისი / ონლაინ
+ნამუშევრები და კონტაქტი: ...</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>გულწრფელად დაწერე</h2><ul><li>კონცეფციას „კონცეფცია“ მიაწერე, შეკვეთას „კლიენტის პროექტი“.</li><li>გაყიდვების ზრდა ან სხვა ციფრი მხოლოდ მაშინ დაწერე, როცა კლიენტმა დაგიდასტურა.</li><li>მიუთითე, რომ საიტი დეველოპერმა ააწყო, და მისი სახელი დაწერე.</li><li>AI თუ გამოიყენე, კითხვაზე პირდაპირ უპასუხე.</li></ul></div>
+<div class="sec"><h2>გამოქვეყნებამდე</h2><p>მონიშვნები მიმდინარე შეკვეთისთვის ინახება.</p><div id="pf"></div></div></section>
+
+<section class="v" id="v-leads" hidden><h1 tabindex="-1">კლიენტების მოზიდვა</h1><p class="lead">კლიენტის ძებნა პირველ კვირაშივე იწყება, რადგან პასუხებს დრო სჭირდება.</p>
+<div class="sec"><h2>თვის გეგმა</h2><dl class="kv">
+<dt>1-ლი კვირა</dt><dd>მოძებნე 5 ბიზნესი. ნაცნობებს უთხარი, რომ საიტების დიზაინს აკეთებ და პირველ კლიენტს ეძებ.</dd>
+<dt>მე-2 კვირა</dt><dd>სია 15-მდე გაზარდე. პირველი case study დადე პროფილზე.</dd>
+<dt>მე-3 კვირა</dt><dd>მისწერე 10-ს, თითოს ცალკე ტექსტით. ერთს მზა დიზაინი აჩვენე.</dd>
+<dt>მე-4 კვირა</dt><dd>შეახსენე, ვინც არ გიპასუხა. მისწერე დანარჩენებს და დანიშნე ზარები.</dd></dl></div>
+<div class="sec"><h2>რით გამოირჩევი</h2><p>კლიენტს სურათს კი არა, <b>მზა, მომუშავე საიტს</b> სთავაზობ: დიზაინს შენ აკეთებ, დეველოპერი უფასოდ აწყობს. პატარა ბიზნესისთვის ეს ყველაზე ძლიერი წინადადებაა, ამიტომ პირველივე მესიჯში თქვი.</p></div>
+<div class="sec"><h2>ვისით დაიწყო</h2><ol style="padding-inline-start:22px"><li><b>ნაცნობის ბიზნესი.</b> ნდობა უკვე არსებობს, ამიტომ პირველი აქ სცადე.</li><li><b>ადგილი, სადაც ხშირად დადიხარ.</b> მიდი და პირადად აჩვენე ტელეფონზე.</li><li><b>Instagram მაღაზია საიტის გარეშე.</b> მისწერე მზა დიზაინით.</li></ol></div>
+<div class="sec"><h2>კარგი პირველი მესიჯი</h2><ul><li>პირველ წინადადებაში ჩანს, რომ მათი გვერდი ნამდვილად ნახე</li><li>ასახელებს ერთ პრობლემას, თავაზიანად</li><li>აჩვენებს სურათს ან ბმულს</li><li>მთავრდება ერთი მარტივი კითხვით</li><li>ტელეფონის ერთ ეკრანზე ეტევა</li></ul><p style="margin-top:10px">ნიმუში <a href="#s1">1-ლ გაჩერებაზეა</a>. ერთსა და იმავე ტექსტს ყველას ნუ გაუგზავნი: ეს სპამია და ეტყობა.</p></div>
+<div class="sec"><h2>თუ არ გიპასუხეს</h2><p>უმეტესობა არ გიპასუხებს და ეს ნორმალურია. 3–4 დღის მერე ერთხელ შეახსენე და მეტჯერ აღარ მისწერო.</p><div class="msg" style="margin-top:12px">გამარჯობა! ჩემი წინა მესიჯი შეიძლება ვერ ნახეთ. თქვენთვის გაკეთებული დიზაინი აქ არის: ...
+თუ ახლა არ გჭირდებათ, სრულიად გასაგებია. წარმატებები!</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>რა უპასუხო</h2><dl class="kv">
+<dt>„რა ღირს?“</dt><dd>„უფასოა, დიზაინიც და აწყობაც, რადგან პორტფოლიოს ვაგროვებ. სანაცვლოდ შეფასებას გთხოვთ. შემიძლია პირობები მოგწეროთ?“</dd>
+<dt>„საიტი არ გვჭირდება, Instagram გვყოფნის“</dt><dd>„გასაგებია. საიტი Instagram-ს არ ცვლის: ბმულს ბიოში ჩასვამთ და ფასს აღარ გკითხავენ. თუ მოგინდებათ, მომწერეთ.“</dd>
+<dt>„ვიფიქრებთ“</dt><dd>„რა თქმა უნდა. ხუთშაბათს მოგწეროთ?“ და მართლა მისწერე.</dd>
+<dt>„რატომ უფასოდ?“</dt><dd>„დამწყები ვარ და ნამდვილი პროექტები მჭირდება. ნამუშევარს პორტფოლიოში დავდებ.“</dd></dl></div>
+<div class="sec"><h2>სად აღრიცხო</h2><p>გახსენი ცხრილი ამ სვეტებით. მხოლოდ საჯარო საქმიანი კონტაქტი ჩაწერე.</p><div class="msg" style="margin-top:12px">ბიზნესი | ბმული | რა პრობლემა აქვს | როდის მივწერე | პასუხი | შემდეგი ნაბიჯი | თარიღი</div><button type="button" class="copy">კოპირება</button></div>
+<div class="sec"><h2>რა დაპოსტო</h2><p>კვირაში 2 პოსტი საკმარისია. ერთი პროექტიდან ოთხი გამოდის:</p><ol style="padding-inline-start:22px;margin-top:8px"><li><b>პრობლემა:</b> „ამ მაღაზიას დღეში რამდენჯერ ეკითხებიან ფასს?“</li><li><b>ესკიზი და შედეგი</b> გვერდიგვერდ</li><li><b>ერთი გადაწყვეტილება:</b> რატომ 3 პროდუქტი და არა 20</li><li><b>მზა ნამუშევარი</b> და მოწოდება: „თუ შენც ასეთი გჭირდება, მომწერე“</li></ol><p style="margin-top:10px">დაწერე მაღაზიის მფლობელისთვის და არა დიზაინერებისთვის. „ფასი მაშინვე ჩანს“ მისთვის გასაგებია, „იერარქია“ არა.</p></div>
+<div class="sec"><h2>ჩაბარების მერე</h2><ul><li>სთხოვე შეფასება იმავე დღეს.</li><li>ჰკითხე: „ვინმეს ხომ არ იცნობთ, ვისაც ასეთი საიტი გამოადგებოდა?“</li><li>ერთი თვის მერე მისწერე და ჰკითხე, როგორ მუშაობს საიტი.</li></ul></div></section>
+
+<section class="v" id="v-stuck" hidden><h1 tabindex="-1">თუ გაიჭედე</h1><p class="lead">ყველა იჭედება. იპოვე შენი სიტუაცია და გადადგი ერთი ნაბიჯი.</p>
+<div class="sec"><h2>დიზაინში</h2>
+<details><summary>ცარიელ ფურცელს ვუყურებ და იდეა არ მაქვს</summary><div>დახურე Figma. ტექსტში დაწერე ყველა სექციის სათაური. მერე ერთი რეფერენსის განლაგება ნაცრისფრად გადახატე შენი ტექსტით. იდეა მუშაობისას მოდის.</div></details>
+<details><summary>მახინჯია და ვერ ვხვდები, რატომ</summary><div>შეამოწმე ამ თანმიმდევრობით: დაშორებები, ზომების სხვაობა, ფერების რაოდენობა, ფოტოს ხარისხი. ჩვეულებრივ პირველ ორშია პრობლემა. გვერდი დააპატარავე: მთავარი მაინც ჩანს?</div></details>
+<details><summary>რეფერენსს ძალიან ჰგავს</summary><div>აიღე 3 რეფერენსი და თითოდან ერთი რამ: ერთიდან განლაგება, მეორედან ფერის განწყობა, მესამედან ბარათი. ტექსტი და ფოტო ყოველთვის შენი კლიენტისაა.</div></details>
+<details><summary>უსასრულოდ ვცვლი და ვერ ვამთავრებ</summary><div>დაიყენე 45 წუთი. გაიარე <a href="#rules">ხარისხის სია</a>. თუ ყველა პუნქტი მონიშნულია, აჩვენე ადამიანს. შემდეგი ცვლილება მხოლოდ შენიშვნის მერე გააკეთე.</div></details></div>
+<div class="sec"><h2>კლიენტთან</h2>
+<details><summary>მიწერის მეშინია</summary><div>პირველი მესიჯი მენტორს წააკითხე და მასთან ერთად გაგზავნე. ყველაზე ცუდი შედეგი უპასუხო მესიჯია, რაც ყველას ემართება.</div></details>
+<details><summary>მასალას არ მიგზავნის</summary><div>მისწერე ზუსტი სია და თარიღი: „ვადა მასალის მიღებიდან ითვლება. ხუთშაბათამდე რომ მომცეთ 6 ფოტო და ფასები, ორშაბათს გაჩვენებთ.“ მანამდე დროებითი ფოტოებით გააგრძელე.</div></details>
+<details><summary>გაქრა შუა პროექტში</summary><div>მისწერე ორჯერ, 3 დღის შუალედით. მერე პროექტი კონცეფციად დაასრულე. მისი ლოგო და ფოტოები ნებართვის გარეშე არ გამოაქვეყნო.</div></details>
+<details><summary>ყოველ დღე აზრს იცვლის</summary><div>ყველა შენიშვნა ერთ სიაში სთხოვე და ბრიფს დაუბრუნდი: „მიზანი შეკვეთები იყო. ეს ცვლილება როგორ დაგვეხმარება?“</div></details>
+<details><summary>მითხრა, რომ არ მოსწონს</summary><div>ეს დიზაინზეა და არა შენზე. იმ წამს ნუ უპასუხებ დაცვით. ჰკითხე, რომელი ნაწილი, და მეორე დღეს 2 ვარიანტი აჩვენე.</div></details></div>
+<div class="sec"><h2>AI-სთან</h2>
+<details><summary>ზოგად, უსარგებლო პასუხს მაძლევს</summary><div>კონტექსტი აკლია. ჩასვი ბრიფი, მიეცი მაგალითი, რომელიც მოგწონს, და უთხარი, რა არ გინდა. ერთ ჯერზე ერთი ამოცანა მიეცი.</div></details>
+<details><summary>ქართული უცნაურად ჟღერს</summary><div>აიღე მხოლოდ აზრი და თვითონ დაწერე ისე, როგორც მეგობარს ეტყოდი.</div></details></div>
+<div class="sec"><h2>როგორ სთხოვო მენტორს დახმარება</h2><div class="msg">რას ვაკეთებ: ...
+რა მინდოდა გამომსვლოდა: ...
+რა გამოვიდა: ... (სქრინშოტი)
+რა ვცადე: ...
+ჩემი აზრით, პრობლემა არის: ...
+კონკრეტული კითხვა: ...</div><button type="button" class="copy">კოპირება</button></div></section>
+
+<section class="v" id="v-ai" hidden><h1 tabindex="-1">როგორ გამოიყენო AI</h1><p class="lead">AI დამხმარეა, გადაწყვეტილება შენია.</p>
+<div class="sec"><h2>რას აკეთებს კარგად</h2><ul><li>კითხვების და იდეების პირველ სიას</li><li>ტექსტის რამდენიმე ვარიანტს</li><li>შენი დიზაინის კრიტიკას სქრინშოტით</li><li>უცნობი სფეროს სწრაფ ახსნას</li></ul></div>
+<div class="sec"><h2>რა უნდა შეამოწმო შენ</h2><ul><li><b>ფაქტები:</b> ფასები, მისამართი და საათები მხოლოდ ბიზნესის წყაროდან აიღე</li><li><b>ქართული:</b> ხმამაღლა წაიკითხე, ბუნებრივად ჟღერს?</li><li><b>გამონაგონი:</b> შეფასებები და ციფრები, რომლებიც არავის უთქვამს, წაშალე</li><li><b>რჩევა:</b> თუ ვერ ხსნი, რატომ არის კარგი, ნუ გამოიყენებ</li></ul><p class="warn">კლიენტის პირადი მონაცემები AI-ს არ მისცე.</p></div>
+<div class="sec"><h2>კარგი prompt-ის 4 ნაწილი</h2><ul><li><b>კონტექსტი:</b> რა ბიზნესია და ვისთვის</li><li><b>ამოცანა:</b> ზუსტად რა გინდა</li><li><b>შეზღუდვა:</b> რამდენი, რა სიგრძის, რა არ უნდა</li><li><b>ფორმა:</b> სია, ცხრილი თუ ტექსტი</li></ul><p style="margin-top:12px">მზა prompt ყოველ გაჩერებაზე გხვდება.</p></div></section>
+<section class="v" id="v-res" hidden><h1 tabindex="-1">რესურსები</h1><p class="lead">საიტები, რომლებიც მუშაობისას დაგჭირდება.</p><div id="rl"></div></section>
+</main>
+
+<template id="find"><div class="sec"><h2>სად ეძებო</h2><ul>
+<li><b>Google Maps:</b> ჩაწერე „ყვავილები თბილისი“ და გახსენი ისინი, ვისაც საიტის ღილაკი არ აქვს</li>
+<li><b>Instagram:</b> მაღაზიები, სადაც შეკვეთას პირად მესიჯში იღებენ და ერთსა და იმავე კითხვას ბევრჯერ პასუხობენ</li>
+<li><b>Facebook:</b> გვერდები, რომელთა საიტის ბმული აღარ იხსნება</li>
+<li><b>შენი უბანი:</b> სალონი, საცხობი, სპორტდარბაზი, სტუდია</li>
+<li><b>ნაცნობები:</b> ვის აქვს ან ვინ მუშაობს პატარა ბიზნესში?</li></ul>
+<details><summary>რა არ აირჩიო ჯერჯერობით</summary><div><ul><li>დიდი ბრენდი, რომელსაც უკვე კარგი საიტი აქვს</li><li>მაღაზია ასობით პროდუქტით: ეს landing page აღარ არის</li><li>ბიზნესი, რომლის შესახებ ინფორმაციას ვერ პოულობ</li></ul></div></details></div>
+<div class="sec"><h2>შეამოწმე არჩეული ბიზნესი</h2><div id="q"></div><p id="score" aria-live="polite"></p></div></template>
+
+<script>{
+const $=s=>document.querySelector(s),KEY='order-map-v1';
+const O=[['ნაცნობი ადგილი','29.12 – 4.01'],['უცხო სფერო','5 – 11.01'],['მომავალი კლიენტი','12 – 18.01'],['ნამდვილი შეკვეთა','19 – 28.01']];
+const Q=['საიტი არ აქვს, ან აქვს მოძველებული','აქტიურია: ბოლო პოსტი 2 კვირაზე ახალია','ვხვდები, რას ყიდის და ვისზე','ერთი მთავარი ქმედება აქვს: შეკვეთა, ჩაწერა ან ზარი','ფოტოები, ფასები ან აღწერა საჯაროდ მოიპოვება','მფლობელთან დაკავშირება მარტივია'];
+// n: სახელი, d: დღე, r: შედეგი, c: კლიენტი მონაწილეობს
+const S=[
+{n:'არჩევა',d:'დღე 1',r:'',c:0,w:'ირჩევ ბიზნესს და იგებ, რა უშლის ხელს გაყიდვაში.',g:'',
+ t:['მოვძებნე 5 კანდიდატი','ერთი ავირჩიე და დავწერე, რატომ','წავიკითხე მათი პოსტები, კომენტარები და შეფასებები','ვნახე 3 კონკურენტი და მათი საიტები'],
+ k:['ჯერ არ სწერ. აკვირდები, რას ეკითხებიან მათ მომხმარებლები.','ხშირი კითხვა კომენტარებში საიტის მომავალი სექციაა.'],
+ u:['Google Maps: შეფასებები','Instagram: პოსტები, highlights, კომენტარები','კონკურენტების საიტები'],
+ p:'ვაკეთებ landing page-ს ბიზნესისთვის: [სახელი, რას ყიდის, სად].\nაი მომხმარებლების კომენტარები და შეფასებები: [ჩასვი სახელების გარეშე].\nდააჯგუფე: 1) რას ეკითხებიან ყველაზე ხშირად, 2) რა მოსწონთ, 3) რა აწუხებთ.\nმხოლოდ ამ ტექსტს დაეყრდენი, არაფერი გამოიგონო.',
+ f:'ერთ წინადადებაში ამბობ, ვინ არის კლიენტი და რა პრობლემა აქვს.'},
+{n:'ბრიფი და კვლევა',d:'დღე 1–2',r:'',c:1,w:'არკვევ, რა სჭირდება კლიენტს და ვინ არის მისი მომხმარებელი.',g:'01 Research: პრობლემა, გადაწყვეტა, მომხმარებლები, personas, კონკურენტები',
+ t:['მოვამზადე 7–10 კითხვა და ველაპარაკე კლიენტს','დავწერე ბრიფი და კლიენტმა დაადასტურა','ველაპარაკე 3–5 ნამდვილ მომხმარებელს ან შევკრიბე მათი კომენტარები','გავაკეთე 1–2 persona ნამდვილი პასუხებით','შევადგინე სამუშაო გეგმა დღეებად'],
+ k:['ჰკითხე მიზანი: „რა უნდა გააკეთოს ადამიანმა საიტზე?“','ბუნდოვანი პასუხი დააზუსტე: „ლამაზში რას გულისხმობთ? მაჩვენეთ მაგალითი.“','შეთანხმდით: რა შედის, 2 რაუნდი შესწორება, ვადა.'],
+ u:['მესიჯის ნიმუში ზემოთ, „კლიენტთან“ ნაწილში','კლიენტის ლოგო, ფოტოები, ფასები'],
+ p:'დამწყები დიზაინერი ვარ და ვხვდები კლიენტს: [ბიზნესი]. მინდა მისთვის landing page.\nშენ ხარ ამ ბიზნესის მფლობელი: დაკავებული, დიზაინში არ ერკვევი და ბუნდოვნად პასუხობ.\nმე დაგისვამ კითხვებს, შენ მოკლედ მიპასუხე, თითო პასუხი თითო მესიჯში.\nროცა დავწერ „დასასრული“, მითხარი, რომელი მნიშვნელოვანი კითხვა გამომრჩა.',
+ f:'ბრიფი დადასტურებულია და კვლევაში არც ერთი გამოგონილი ციფრი არ არის.'},
+{n:'სტრუქტურა',d:'დღე 2',r:'',c:0,w:'წყვეტ, რა გვერდები და სექციები სჭირდება და რა გზას გადის მომხმარებელი.',g:'02 Site Map & User Flow',
+ t:['დავხატე sitemap: გვერდები და სექციები','დავხატე მთავარი user flow: საიდან მოდის, რას აჭერს, სად სრულდება','ჩავამატე „თუ არა“ გზები: შეცდომა, დაკეტილია, არ არის მარაგში','შევამოწმე, რომ ყველა სექცია ბრიფის მიზანს ემსახურება'],
+ k:['მთელი სქემის ჩვენება საჭირო არ არის. უთხარი სიტყვებით: „შემოდის Instagram-იდან, ხედავს ფასს, გვწერს.“'],
+ u:['Figma ან FigJam: მართკუთხედები და ისრები','MuseumGeo-ს მეორე გვერდი: შენივე მაგალითი'],
+ p:'აი ბრიფი: [ჩასვი].\nშემომთავაზე landing page-ის სექციების 2 განსხვავებული თანმიმდევრობა.\nმერე აღწერე მთავარი გზა: საიდან მოდის მომხმარებელი, რას აჭერს, სად შეიძლება გაჩერდეს და რატომ.\nრომელ ფაქტსაც ბრიფში ვერ პოულობ, დაწერე „საკითხავია კლიენტთან“.',
+ f:'მომხმარებლის გზას შემოსვლიდან შეკვეთამდე თითით გაჰყვები და არსად წყდება.'},
+{n:'ესკიზი',d:'დღე 3',r:'',c:1,w:'ალაგებ შინაარსს ნაცრისფრად. ფერები მერე იქნება.',g:'03 Wireframes: ყველა ეკრანი desktop-ზე და mobile-ზე',
+ t:['შევაგროვე 5–8 რეფერენსი და თითოს მივაწერე, რა მომწონს','დავწერე ყველა სექციის ნამდვილი ტექსტი ქართულად','ავაწყე wireframe desktop-ზე','იგივე გავაკეთე mobile-ზე','კლიენტმა თანმიმდევრობა დაამტკიცა'],
+ k:['უთხარი: „ახლა მხოლოდ შინაარსს ვუყურებთ, ფერები შემდეგ ეტაპზე იქნება.“','ჰკითხე: „რამე მნიშვნელოვანი ხომ არ აკლია?“'],
+ u:['Mobbin, Land-book, Lapa Ninja: რეფერენსები','ერთი რეფერენსიდან ერთ იდეას იღებ, მთელ გვერდს არ აკოპირებ'],
+ p:'აი landing page-ის სექციები: [ჩამოთვალე]. აუდიტორია: [ვინ]. მთავარი ქმედება: [რა].\nთითო სექციისთვის დამიწერე სათაურის 3 ვარიანტი ქართულად, მაქსიმუმ 6 სიტყვა, და ახსნა მაქსიმუმ 2 წინადადებით.\nმარტივი, ყოველდღიური ენა. ფასები და ფაქტები არ გამოიგონო.',
+ f:'უცხო ადამიანი 5 წამში ხვდება, რას ყიდის გვერდი და სად უნდა დააჭიროს.'},
+{n:'დიზაინ სისტემა',d:'დღე 3–4',r:'',c:0,w:'ჯერ წესებს და ნაწილებს აკეთებ, რომ ეკრანები სწრაფად და ერთნაირად აიწყოს.',g:'04 Design System: ფერები, ტიპოგრაფია, დაშორებები, ხატულები, კომპონენტები',
+ t:['ავირჩიე 3–5 ფერი და შევინახე variables-ად ან სტილებად','ავირჩიე შრიფტი ქართული ასოებით და გავაკეთე ტექსტის სტილები','გავაკეთე ღილაკი ყველა მდგომარეობით','გავაკეთე ბარათი, ველი, header და footer კომპონენტებად','შევამოწმე კონტრასტი'],
+ k:['თუ ბრენდის ფერები აქვს, იქიდან იწყებ. თუ არა, აჩვენე 2 მიმართულება და ერთი აარჩევინე.'],
+ u:['Google Fonts: ქართული შრიფტები','Lucide: ხატულები','WebAIM: კონტრასტის შემოწმება'],
+ p:'ბიზნესი: [რას ყიდის], განწყობა: [3 სიტყვა], ლოგოს ფერი: [კოდი].\nშემომთავაზე 3 პალიტრა landing page-ისთვის: ფონი, ტექსტი, მეორე ფერი, აქცენტი, HEX კოდებით.\nთითოზე დაწერე, რატომ უხდება ამ ბიზნესს.\nკონტრასტს მე თვითონ შევამოწმებ.',
+ f:'ახალი სექცია მხოლოდ მზა კომპონენტებით და სტილებით იწყობა.'},
+{n:'ეკრანები',d:'დღე 4–5',r:'',c:0,w:'დამტკიცებულ ესკიზს მზა დიზაინად აქცევ.',g:'05 UI Screens: desktop 1440 და mobile 390',
+ t:['ავაწყე desktop ვერსია auto layout-ით','ავაწყე mobile ვერსია','დავხატე ფორმის შეცდომა და წარმატების ეკრანი','ყველა თარიღი, ფასი და მისამართი ყველგან ერთნაირია','გავიარე ხარისხის სია „დიზაინის წესებში“'],
+ k:['თუ ვადას ვერ ასწრებ, დღესვე მისწერე. ბოლო დღეს უკვე გვიანია.','შუალედში გაუგზავნე მხოლოდ პირველი ეკრანი, რომ მიმართულება დაადასტუროს.'],
+ u:['Unsplash, Pexels: ფოტოები','შენი დიზაინ სისტემა'],
+ p:'[მიამაგრე დიზაინის სქრინშოტი]\nეს არის landing page: [ბიზნესი], მთავარი მიზანია [ქმედება].\nშეაფასე როგორც მკაცრმა დიზაინერმა: იერარქია, დაშორებები, კონტრასტი, mobile.\nცალკე იპოვე ყველა შეუსაბამობა: თარიღები, ფასები, შეცდომები ტექსტში, აქტიური მენიუ.\nმომეცი 5 ყველაზე მნიშვნელოვანი პრობლემა. ქება არ მინდა.',
+ f:'ორივე ზომა მზადაა, ტექსტი ნამდვილია და ხარისხის სია ბოლომდე მონიშნულია.'},
+{n:'ჩვენება და შესწორება',d:'დღე 5–6',r:'',c:1,w:'უხსნი გადაწყვეტილებებს და შენიშვნებს კონკრეტულ საქმედ აქცევ.',g:'',
+ t:['მოვამზადე 5-წუთიანი ახსნა და ხმამაღლა გავიარე','კლიენტს ვაჩვენე და შენიშვნები სიად ჩამოვწერე','ბუნდოვანი შენიშვნები დავაზუსტე','შევასწორე და მივწერე, რა შეიცვალა','კლიენტმა საბოლოო ვერსია დაადასტურა'],
+ k:['დაიწყე მისი მიზნით: „გინდოდათ მეტი შეკვეთა, ამიტომ...“','თავს ნუ დაიცავ. ჯერ ჰკითხე: „კონკრეტულად რომელი ნაწილი?“','თუ არ ეთანხმები, აუხსენი მიზეზი და აჩვენე 2 ვარიანტი.','ახალი სექცია შესწორება არ არის. ცალკე შეთანხმდით.'],
+ u:['Figma-ს prototype რეჟიმი','დამტკიცებული ბრიფი: მას უბრუნდები, როცა აზრი იცვლება'],
+ p:'კლიენტის შენიშვნები: [ჩასვი]. ბრიფი: [ჩასვი].\nგადააქციე სიად: 1) გასაგებია და შემიძლია შევასწორო, 2) ბუნდოვანია და კითხვა სჭირდება, 3) ახალი სამუშაოა და ბრიფში არ იყო.\nმე-2 ჯგუფისთვის დაწერე თითო მოკლე, თავაზიანი კითხვა.',
+ f:'სიის ყველა პუნქტი დახურულია და კლიენტმა წერილობით თქვა „კი“.'},
+{n:'ჩაბარება და აწყობა',d:'დღე 6–7',r:'',c:1,w:'დიზაინს დეველოპერს გადასცემ, ის საიტს აწყობს, შენ კი ამოწმებ.',g:'',
+ t:['ფაილი დავალაგე: გვერდები, სახელები, კომპონენტები','დეველოპერს გადავეცი ფაილი, სურათები და ახსნა','აწყობილი საიტი დიზაინს შევადარე და განსხვავებები დავწერე','კლიენტს გავუგზავნე მზა საიტის ბმული','ვთხოვე შეფასება და პორტფოლიოში გამოყენების უფლება'],
+ k:['უთხარი, რა მიიღო და რა არის შემდეგი ნაბიჯი.','შეფასება მაშინვე სთხოვე, სანამ კმაყოფილია.'],
+ u:['„დეველოპერთან“ გვერდი: რას გადასცემ და როგორ ამოწმებ','PageSpeed: საიტის სისწრაფე'],
+ p:'[მიამაგრე დიზაინის და აწყობილი საიტის სქრინშოტები]\nპირველი დიზაინია, მეორე აწყობილი საიტი.\nჩამოწერე განსხვავებები ცხრილად: სად, როგორ უნდა იყოს, როგორ არის.\nთუ დარწმუნებული არ ხარ, მიუთითე და მე შევამოწმებ.',
+ f:'საიტი იხსნება, დიზაინს ემთხვევა და კლიენტს ბმული აქვს.'},
+{n:'Case study',d:'დღე 7',r:'',c:0,w:'პროექტს ამბად აქცევ: რა პრობლემა იყო, რა გადაწყვიტე და რა გამოვიდა.',g:'06 Case Study: სექციები, თითო ცალკე სურათად ექსპორტისთვის',
+ t:['დავწერე ტექსტი: პრობლემა, გადაწყვეტა, 2–3 მთავარი გადაწყვეტილება','ავაწყე case study Figma-ში','შაბლონის ტექსტი და გამოგონილი ციფრები არსად დარჩა','გამოვაქვეყნე Behance-ზე, საიტის ბმულით','ჩავწერე 3 შეცდომა, რომელსაც შემდეგში აღარ გავიმეორებ'],
+ k:['გამოქვეყნებამდე ნებართვა მიიღე. თუ უარს ამბობს, სახელის და ლოგოს გარეშე აჩვენე.','მზა ბმული მასაც გაუგზავნე: შეიძლება გააზიაროს.'],
+ u:['Behance: ნახე, როგორ ყვებიან სხვები','„Case study და პორტფოლიო“: აგებულება და შემოწმების სია'],
+ p:'დამეხმარე case study-ს ტექსტში.\nბიზნესი და პრობლემა: [ჩაწერე]. რა გავარკვიე კვლევაში: [ჩაწერე]. 3 გადაწყვეტილება და მიზეზი: [ჩაწერე]. რა შევცვალე შენიშვნების შემდეგ: [ჩაწერე].\nსტატუსი: [კონცეფცია ან კლიენტის პროექტი].\nთითო სექციაზე მაქსიმუმ 40 სიტყვა, მარტივი ენით. შედეგები და ციფრები არ გამოიგონო.',
+ f:'ადამიანი, ვინც პროექტი არ იცის, 1 წუთში ხვდება პრობლემას და შენს გადაწყვეტას.'}];
+const M=[
+['პირველი მიწერა ნამდვილ ბიზნესს','გამარჯობა! მე ... ვარ, დამწყები დიზაინერი. ვნახე, რომ შეკვეთებს Instagram-ში იღებთ და ხშირად გეკითხებიან ფასს და მიწოდებას.\nმოგიმზადეთ საიტის გვერდის დიზაინი, სადაც ეს პასუხები ერთად არის: ...\nპორტფოლიოსთვის ვმუშაობ, ამიტომ დიზაინიც უფასოა და საიტის აწყობაც: ჩემთან ერთად დეველოპერი მუშაობს. თუ მოგეწონათ, თქვენი სურვილით შევცვლით. 10 წუთი გექნებათ ამ კვირაში?'],
+['კითხვები ბრიფისთვის','მადლობა დაინტერესებისთვის! რომ ზუსტად გავიგო, რა გჭირდებათ, რამდენიმე კითხვა მაქვს:\n1. რა უნდა გააკეთოს ადამიანმა საიტზე: დარეკოს, შეუკვეთოს თუ ჩაეწეროს?\n2. ვინ არის თქვენი მთავარი მომხმარებელი?\n3. რას გეკითხებიან ყველაზე ხშირად?\n4. რატომ გირჩევენ სხვის ნაცვლად?\n5. გაქვთ ლოგო, ფოტოები, ფასები?\n6. რომელი საიტი მოგწონთ და რატომ?\n7. როდისთვის გჭირდებათ?'],
+['როცა ამბობს „რაღაც არ მომწონს“','გასაგებია, მადლობა გულწრფელობისთვის. რომ სწორად შევასწორო, დამიზუსტეთ: რომელი ნაწილი გიშლით ხელს, ფერი, ტექსტი, ფოტო თუ განლაგება?\nთუ გაქვთ მაგალითი, რომელიც უფრო მოგწონთ, გამომიგზავნეთ და ხვალ 2 ვარიანტს გაჩვენებთ.'],
+['როცა ახალ სამუშაოს ამატებს','კარგი იდეაა. ბრიფში ერთ გვერდზე შევთანხმდით, ეს კი დამატებითი სამუშაოა.\nგთავაზობთ, ჯერ ეს გვერდი დავასრულოთ შეთანხმებულ ვადაში და მერე ცალკე ვილაპარაკოთ ახალზე: რა იქნება, როდის და რა პირობით. გაწყობთ?'],
+['როცა ვადას ვერ ასწრებ','გამარჯობა! მინდა წინასწარ გითხრათ: mobile ვერსიას კიდევ 1 დღე სჭირდება. დღეს გამოგიგზავნით მზა desktop ვერსიას, დანარჩენს კი ხვალ 18:00-მდე. ბოდიშს გიხდით დაგვიანებისთვის.'],
+['ჩაბარება','გამარჯობა! თქვენი საიტი მზადაა: ...\nგახსენით ტელეფონიდანაც და გაგზავნეთ ერთი სატესტო შეკვეთა.\nორი თხოვნა მაქვს: შემიძლია ნამუშევარი პორტფოლიოში დავდო? და თუ კმაყოფილი ხართ, 2 წინადადებით დამიწერთ, როგორი იყო ჩემთან მუშაობა? დიდი მადლობა!']];
+const R=[['რეფერენსები',[['Mobbin','https://mobbin.com','ნამდვილი აპები და საიტები'],['Land-book','https://land-book.com','landing page-ები'],['Lapa Ninja','https://www.lapa.ninja','landing page-ები სფეროების მიხედვით']]],['შრიფტი და ფერი',[['Google Fonts','https://fonts.google.com','ენის ფილტრში აირჩიე Georgian'],['Realtime Colors','https://www.realtimecolors.com','ფერები მზა გვერდზე'],['WebAIM','https://webaim.org/resources/contrastchecker/','ტექსტზე მინიმუმ 4.5:1']]],['ფოტო და ხატულა',[['Unsplash','https://unsplash.com','უფასო ფოტოები'],['Pexels','https://www.pexels.com','უფასო ფოტოები და ვიდეო'],['Lucide','https://lucide.dev','ერთი სტილის ხატულები']]],['Figma',[['Figma Community','https://www.figma.com/community','მზა ფაილები სასწავლად'],['Figma Help','https://help.figma.com','როცა ღილაკს ვერ პოულობ']]],['ბიზნესის კვლევა',[['Google Maps','https://www.google.com/maps','ბიზნესები და შეფასებები'],['Meta Ad Library','https://www.facebook.com/ads/library','რა რეკლამას უშვებენ კონკურენტები']]],['მზა საიტის შემოწმება',[['PageSpeed Insights','https://pagespeed.web.dev','რამდენად სწრაფია საიტი']]],['პორტფოლიო',[['Behance','https://www.behance.net','ნახე, როგორ აღწერენ პროექტს სხვები']]]];
+const W=['<b>სწავლობ:</b> მთელ გზას თავიდან ბოლომდე. აირჩიე ბიზნესი, სადაც თვითონ ყოფილხარ. მენტორი კლიენტს თამაშობს და ყოველ გაჩერებაზე გამოწმებს.','<b>სწავლობ:</b> სწორ კითხვებს და დაგეგმვას. აირჩიე სფერო, რომელიც არ იცი: კლინიკა, ავტოსერვისი, სასტუმრო. მენტორი ამოწმებს ბრიფს, ესკიზს და ეკრანებს.','<b>სწავლობ:</b> დამოუკიდებლად მუშაობას და კლიენტთან მიწერას. აირჩიე ბიზნესი, რომელსაც დიზაინს მართლა აჩვენებ. მენტორი მხოლოდ საბოლოო ვერსიას ნახავს.','<b>სწავლობ:</b> ნამდვილ კლიენტთან და ვადაში მუშაობას. ყველაფერს შენ აკეთებ, მენტორი მხოლოდ საიტს აწყობს.'];
+const H=[['ex','მაგალითი','ერთი პროექტი თავიდან ბოლომდე, ყველა შედეგით'],['plan','დაგეგმვა','საათების განაწილება და გეგმის შაბლონი'],['rules','დიზაინის წესები','ზომები, ფერი, შრიფტი და ხარისხის სია'],['figma','მუშაობა Figma-ში','ფაილი, აწყობა, mobile, კლავიშები'],['deal','შეთანხმება და ფასი','ზარი, პირობები, ფასის დათვლა'],['live','დეველოპერთან','რას გადასცემ და როგორ ამოწმებ საიტს'],['port','Case study და პორტფოლიო','აგებულება, სურათები, გამოქვეყნება'],['leads','კლიენტების მოზიდვა','ვის მისწერო, რა და როდის'],['ai','AI-ს გამოყენება','რას მისცე და რა შეამოწმო'],['stuck','თუ გაიჭედე','ხშირი სიტუაციები და პირველი ნაბიჯი'],['res','რესურსები','ბმულები, რომლებიც დაგჭირდება'],['ready','მზად ხარ დამოუკიდებლად?','რა უნდა შეგეძლოს თვის ბოლოს']];
+const HS=[['ex','leads'],['ex','plan','deal'],['ex','figma'],['ex','rules'],['rules','figma'],['rules','figma','stuck'],['ex','deal','stuck'],['live','figma'],['port','ex']]; // გაჩერება → დამხმარე გვერდები
+const QA=['უცხო ადამიანმა 5 წამში თქვა, რას ყიდის გვერდი','მთავარი ღილაკი პირველ ეკრანზე ჩანს, mobile-ზეც','ყველა ღილაკი ერთნაირია და გასაგებად წერია, რა მოხდება','დაშორებები მხოლოდ 8-ის ჯერადია','მაქსიმუმ 2 შრიფტი და 4 ფერი','ტექსტის კონტრასტი შემოწმებულია','ტექსტი mobile-ზე 16-ზე ნაკლები არ არის','ფოტოები მკვეთრია და ერთ სტილშია','ყველა ფაქტი შემოწმებულია: ფასი, მისამართი, საათები','ტექსტი ხმამაღლა წავიკითხე და შეცდომები გავასწორე','გრძელი სახელი ან ფასი ბარათს არ აფუჭებს','ფორმას აქვს შეცდომის და წარმატების ტექსტი','აქტიური მენიუ სწორ გვერდს აჩვენებს','ერთი და იგივე თარიღი, ფასი და მისამართი ყველა ეკრანზე ემთხვევა'];
+const RD=['ვიპოვე ბიზნესი და პირველი მესიჯი თვითონ მივწერე','ზარზე კითხვები დავსვი და მიზანი დავაზუსტე','ბრიფი და პირობები დავწერე და დავადასტურებინე','გეგმა დღეებად შევადგინე და ვადაში ჩავეტიე','sitemap, user flow და ესკიზი დახმარების გარეშე გავაკეთე','დიზაინ სისტემა და ეკრანები დახმარების გარეშე ავაწყე','შეცდომები ჩემით ვიპოვე, სანამ სხვა მაჩვენებდა','დიზაინი ავხსენი და „არ მომწონს“ კონკრეტულ სიად ვაქციე','დეველოპერს ფაილი ისე გადავეცი, რომ კითხვა თითქმის არ გაუჩნდა','აწყობილი საიტი დიზაინს შევადარე','case study გამოვაქვეყნე'];
+const PF=['ყდა ტელეფონზეც გასაგებია','არსად დარჩა შაბლონის ტექსტი ან გამოგონილი ციფრი','პირველ წინადადებაში ჩანს, რა ბიზნესია და რა პრობლემა','desktop და mobile ორივე ჩანს','2–3 გადაწყვეტილება მიზეზით არის ახსნილი','წერია, კონცეფციაა თუ კლიენტის პროექტი','ფოტოების და ლოგოს გამოყენების უფლება მაქვს','კონტაქტი ბოლოში ჩანს და ბმული მუშაობს','მენტორმა ან მეგობარმა წაიკითხა'];
+const MS=[[0],[1],[],[],[],[4],[2,3],[5],[]]; // რომელ გაჩერებაზე რომელი მესიჯი ჩანს
+
+let st={o:0,b:['','','',''],c:{}};
+const now=new Date(),day=now.getFullYear()*1e4+(now.getMonth()+1)*100+now.getDate();
+st.o=day<20270105?0:day<20270112?1:day<20270119?2:3;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}};
+const box=(id,t)=>`<label class="check"><input type="checkbox" id="${id}"><span>${t}</span></label>`,li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`,copy='<button type="button" class="copy">კოპირება</button>';
+$('#nav').innerHTML=`<a href="#start">ამოცანა</a><ol>${S.map((s,i)=>`<li><a href="#s${i+1}" aria-label="${i+1}. ${s.n}"><i>${i+1}</i><span>${s.n}</span></a></li>`).join('')}</ol><p class="hh">დამხმარე</p><a class="hl" href="#help">დამხმარე</a>${H.map(h=>`<a class="hp" href="#${h[0]}">${h[1]}</a>`).join('')}`;
+$('#hub').innerHTML=H.map(h=>`<a href="#${h[0]}">${h[1]}<span>${h[2]}</span></a>`).join('');
+$('#orders').innerHTML=O.map((o,i)=>`<button type="button" id="o${i}"><b>${i+1}. ${o[0]} · ${o[1]}</b><span>${W[i]}</span></button>`).join('');
+$('#stages').innerHTML=S.map((s,i)=>`<section class="v" id="v-s${i+1}" hidden><p class="tag">გაჩერება ${i+1} / ${S.length} · ${s.d}</p><h1 tabindex="-1">${s.n}</h1><p class="lead">${s.w}</p>${s.g?`<p class="fg"><b>გვერდი Figma-ში:</b> ${s.g}</p>`:''}
+<div class="sec"><h2>რა უნდა გააკეთო</h2>${s.t.map((t,j)=>box(`u${i}-${j}`,t)).join('')}</div>${i?'':$('#find').innerHTML}
+<div class="sec"><h2>კლიენტთან</h2>${li(s.k)}${MS[i].map(k=>`<details><summary>მესიჯის ნიმუში: ${M[k][0]}</summary><div><div class="msg">${M[k][1]}</div>${copy}</div></details>`).join('')}</div>
+<div class="sec"><h2>AI დაგეხმარება</h2><p>დააკოპირე და კვადრატულ ფრჩხილებში შენი ინფორმაცია ჩაწერე.</p><div class="msg" style="margin-top:12px">${s.p}</div>${copy}</div>
+<div class="sec"><h2>რესურსები</h2>${li(s.u)}<p style="margin-top:8px"><a href="#res">ყველა ბმული</a></p></div>
+<div class="sec"><h2>დაწვრილებით</h2><div class="links">${HS[i].map(k=>{const h=H.find(x=>x[0]===k);return`<a href="#${k}">${h[1]}</a>`}).join('')}</div></div>
+<div class="goal"><h3>მზად ხარ შემდეგისთვის, როცა</h3><p>${s.f}</p></div>
+<div class="step">${i?`<a href="#s${i}">უკან</a>`:'<a href="#start">უკან</a>'}${i<S.length-1?`<a class="go" href="#s${i+2}">შემდეგი: ${S[i+1].n}</a>`:'<a class="go" href="#start">შემდეგი შეკვეთა</a>'}</div></section>`).join('');
+$('#rd').innerHTML=RD.map((q,i)=>box('rd'+i,q)).join('');
+$('#qa').innerHTML=QA.map((q,i)=>box('qa'+i,q)).join('');$('#pf').innerHTML=PF.map((q,i)=>box('pf'+i,q)).join('');
+$('#q').innerHTML=Q.map((q,i)=>box('q'+i,q)).join('');
+$('#rl').innerHTML=R.map(r=>`<div class="sec"><h2>${r[0]}</h2><ul class="dl">${r[1].map(x=>`<li><a href="${x[1]}" target="_blank" rel="noopener"><b>${x[0]}</b></a><br>${x[2]}</li>`).join('')}</ul></div>`).join('');
+
+const fl=(c,d)=>`<svg viewBox="0 0 120 100" aria-hidden="true"><g stroke="#5f7d55" stroke-width="3" fill="none"><path d="M60 92L36 42M60 92V34M60 92L85 44"/></g>${[[36,38,c],[60,28,d],[85,40,c],[48,56,d],[73,58,c]].map(([x,y,k])=>[0,72,144,216,288].map(a=>`<ellipse cx="${x}" cy="${y-8}" rx="6" ry="9" fill="${k}" transform="rotate(${a} ${x} ${y})"/>`).join('')+`<circle cx="${x}" cy="${y}" r="4.5" fill="#f3c969"/>`).join('')}<path d="M42 68L60 98L79 68Q60 78 42 68Z" fill="#e9cfae"/></svg>`;
+const mk=k=>`<div class="mk ${k}"><div class="n"><b>მინდორი</b>${k.includes('m')?'':'<span>თაიგულები · მიწოდება</span>'}</div><div class="h"><div><strong>თაიგული დღესვე, თბილისში</strong><p>აირჩიე, მოგვწერე მისამართი და ჩვენ მივიტანთ.</p><u>აირჩიე თაიგული</u></div><div class="pic">${fl('#d9577f','#f2a3b3')}</div></div><div class="c">${[['ველური','45 ₾','#c46a9a','#efc4d6'],['ნაზი','60 ₾','#f0a58f','#f7d4c4'],['დიდი დღე','90 ₾','#a8325a','#e58aa3']].map(x=>`<div><div class="pic">${fl(x[2],x[3])}</div><b>${x[0]}</b><br>${x[1]}</div>`).join('')}</div><div class="e"><div><b>1. აირჩიე</b><br>სამი თაიგულიდან</div><div><b>2. მოგვწერე</b><br>მისამართი და დრო</div><div><b>3. მიიღე</b><br>10:00-დან 21:00-მდე</div></div><div><b>დღესვე მოიტანთ?</b><br>კი, თუ 18:00-მდე მოგვწერ.</div><div class="z">მიწოდება თბილისში · გადახდა მიღებისას</div></div>`;
+document.querySelectorAll('[data-mk]').forEach(e=>{const w=e.dataset.mk;e.innerHTML=`<figure><figcaption>Desktop</figcaption>${mk(w)}</figure><figure><figcaption>Mobile</figcaption>${mk(w+' m')}</figure>`});
+const PC=[5,8,5,12,10,22,6,4,8]; // % საათებიდან, დანარჩენი 20 სათადარიგოა
+const plan=()=>{const n=st.h||20,f=x=>{const v=Math.round(n*x/50)/2||.5;return String(v).replace('.',',')+' სთ'};$('#hrs').value=n;$('#hv').textContent=n+' საათი';
+ $('#bars').innerHTML=S.map((s,i)=>`<div><span>${s.n}</span><i style="width:${PC[i]/22*100}%"></i><b>${f(PC[i])}</b></div>`).join('')+`<div class="r"><span>სათადარიგო</span><i style="width:${20/22*100}%"></i><b>${f(20)}</b></div>`;
+ $('#hn').textContent=n<14?'ეს ცოტაა სრული გვერდისთვის. დატოვე 3 სექცია ან ვადა გაზარდე.':n<26?'ეყოფა ერთ გვერდს 4–5 სექციით.':'კარგი დროა. დამატებითი საათები დიზაინს და შემოწმებას მიუძღვენი.'};
+$('#hrs').addEventListener('input',e=>{st.h=+e.target.value;save();plan()});
+const on=id=>!!st.c[st.o+':'+id],full=i=>S[i].t.every((_,j)=>on(`u${i}-${j}`));
+const upd=()=>{const n=Q.filter((_,i)=>on('q'+i)).length;
+ $('#score').textContent=`${n} / 6. `+(n>=5?'კარგი არჩევანია, დაიწყე.':n===4?'შეიძლება, მაგრამ სხვა კანდიდატებიც შეამოწმე.':'დასაწყებად მინიმუმ 5 გჭირდება.');
+ $('#now').textContent=`შეკვეთა ${st.o+1}: ${st.b[st.o]||O[st.o][0]}`;
+ document.querySelectorAll('#nav i').forEach((e,i)=>{const f=full(i);e.classList.toggle('on',f);e.textContent=f?'✓':i+1})};
+const show=()=>{O.forEach((_,i)=>$('#o'+i).setAttribute('aria-pressed',i===st.o));$('#biz').value=st.b[st.o]||'';
+ document.querySelectorAll('.check input').forEach(e=>e.checked=on(e.id));upd()};
+const go=first=>{let v=location.hash.slice(1);if(!/^[a-z0-9]+$/.test(v)||!$('#v-'+v))v='start';const hp=H.some(h=>h[0]===v);$('.hl').classList.toggle('cur',hp);if(hp)$('#nav').scrollLeft=9999;
+ document.querySelectorAll('.v').forEach(e=>e.hidden=e.id!=='v-'+v);
+ document.querySelectorAll('#nav a').forEach(a=>{if(a.hash==='#'+v){a.setAttribute('aria-current','page');const n=$('#nav');if(a.offsetWidth)n.scrollLeft+=a.getBoundingClientRect().left-n.getBoundingClientRect().left-n.clientWidth/2+a.offsetWidth/2}else a.removeAttribute('aria-current')});
+ if(!first){scrollTo(0,0);$('#v-'+v+' h1').focus({preventScroll:true})}};
+addEventListener('hashchange',()=>go());
+$('#orders').addEventListener('click',e=>{const b=e.target.closest('button');if(b){st.o=+b.id[1];save();show()}});
+$('#biz').addEventListener('input',e=>{st.b[st.o]=e.target.value;save();upd()});
+document.addEventListener('change',e=>{if(e.target.matches('.check input')){st.c[st.o+':'+e.target.id]=e.target.checked;save();upd()}});
+document.addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const m=b.previousElementSibling;try{await navigator.clipboard.writeText(m.textContent);b.textContent='დაკოპირდა'}catch{getSelection().selectAllChildren(m);b.textContent='მონიშნულია, დააკოპირე'}setTimeout(()=>b.textContent='კოპირება',2000)});
+const start=d=>{try{const s=d?.c?d:JSON.parse(localStorage.getItem(KEY));if(s?.c)st=s}catch{}show();plan();go(1)};
+const h=window.claude?.hot;h?.snapshot?.(()=>st);h?.ready?h.ready(start):start(h?.data);
+}</script>
+</body></html>
